@@ -289,10 +289,42 @@ Error: main: Could not initialize canvas
 [loop] fragment-steps=5:fragment-uniform=true:vertex-steps=5: FPS: 44 FrameTime: 22.727 ms
 ```
 
- * `vb` / Gallium: 
+ * `vb` / Gallium (glmark2 Score: `26`) 
+   * on/off -screen???
 ```
-TODO
+[build] use-vbo=false: FPS: 48 FrameTime: 20.833 ms
+[build] use-vbo=true: FPS: 49 FrameTime: 20.408 ms
+[texture] texture-filter=nearest: FPS: 54 FrameTime: 18.519 ms
+[texture] texture-filter=linear: FPS: 49 FrameTime: 20.408 ms
+[texture] texture-filter=mipmap: FPS: 44 FrameTime: 22.727 ms
+[shading] shading=gouraud: FPS: 35 FrameTime: 28.571 ms
+[shading] shading=blinn-phong-inf: FPS: 29 FrameTime: 34.483 ms
+[shading] shading=phong: FPS: 25 FrameTime: 40.000 ms
+[bump] bump-render=high-poly: FPS: 16 FrameTime: 62.500 ms
+[bump] bump-render=normals: FPS: 52 FrameTime: 19.231 ms
+[bump] bump-render=height: FPS: 46 FrameTime: 21.739 ms
+[effect2d] kernel=0,1,0;1,-4,1;0,1,0;: FPS: 20 FrameTime: 50.000 ms
+[effect2d] kernel=1,1,1,1,1;1,1,1,1,1;1,1,1,1,1;: FPS: 10 FrameTime: 100.000 ms
+[pulsar] light=false:quads=5:texture=false: FPS: 36 FrameTime: 27.778 ms
+[desktop] blur-radius=5:effect=blur:passes=1:separable=true:windows=4: FPS: 4 FrameTime: 250.000 ms
+[desktop] effect=shadow:windows=4: FPS: 10 FrameTime: 100.000 ms
+[buffer] columns=200:interleave=false:update-dispersion=0.9:update-fraction=0.5:update-method=map: FPS: 17 FrameTime: 58.824 ms
+[buffer] columns=200:interleave=false:update-dispersion=0.9:update-fraction=0.5:update-method=subdata: FPS: 17 FrameTime: 58.824 ms
+[buffer] columns=200:interleave=true:update-dispersion=0.9:update-fraction=0.5:update-method=map: FPS: 17 FrameTime: 58.824 ms
+[ideas] speed=duration: FPS: 20 FrameTime: 50.000 ms
+[jellyfish] <default>: FPS: 8 FrameTime: 125.000 ms
+[terrain] <default>: FPS: 0 FrameTime: inf ms
+[conditionals] fragment-steps=0:vertex-steps=0: FPS: 31 FrameTime: 32.258 ms
+[conditionals] fragment-steps=5:vertex-steps=0: FPS: 17 FrameTime: 58.824 ms
+[conditionals] fragment-steps=0:vertex-steps=5: FPS: 31 FrameTime: 32.258 ms
+[function] fragment-complexity=low:fragment-steps=5: FPS: 24 FrameTime: 41.667 ms
+[function] fragment-complexity=medium:fragment-steps=5: FPS: 17 FrameTime: 58.824 ms
+[loop] fragment-loop=false:fragment-steps=5:vertex-steps=5: FPS: 24 FrameTime: 41.667 ms
+[loop] fragment-steps=5:fragment-uniform=false:vertex-steps=5: FPS: 25 FrameTime: 40.000 ms
+[loop] fragment-steps=5:fragment-uniform=true:vertex-steps=5: FPS: 21 FrameTime: 47.619 ms
 ```
+
+
 
 ### Using Gpu-Test 0.7.0 (URL?):
 
