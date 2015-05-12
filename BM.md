@@ -10,8 +10,8 @@ Both hosts have X11, Docker and many packages installed.
  * x11perf 1.2
  * glxinfo & glxgears
  * glmark2 (Open GL (ES) 2.0) 2012.08 
- * GpuTest 0.7.0 (link?) // NOTE: no suitable OSX build for comparison :(
- * OpenArena (ver ?), Single-threaded
+ * GpuTest Linux_x64 0.7.0 (http://www.Geeks3D.com/GpuTest/) ( NOTE: no suitable OSX build for comparison :( )
+ * OpenArena, Single-threaded
 
 ## Setups (in all cases hosts have appropriate LIBGL installed and kernel modules loaded):
 
@@ -23,14 +23,23 @@ Both hosts have X11, Docker and many packages installed.
 
 * CMD: `glxgears -fullscreen -info`
 
-* INFO output on `vb` with direct GPU access (baseline and docker):
+* `vb` baseline and docker:
 ```
 GL_RENDERER   = Chromium
 GL_VERSION    = 2.1 Chromium 1.9
 GL_VENDOR     = Humper
 ```
 
-* INFO output on `arch` (baseline and docker):
+* `vb` & `arch` / baseline & docker / *`Gallium`*
+
+```
+GL_RENDERER   = Gallium 0.4 on llvmpipe (LLVM 3.4, 128 bits)
+GL_VERSION    = 2.1 Mesa 10.1.3
+GL_VENDOR     = VMware, Inc.
+```
+
+
+* `arch` baseline and docker:
 ```
 GL_RENDERER   = GeForce 9300 GS/PCIe/SSE2
 GL_VERSION    = 3.3.0 NVIDIA 340.76
@@ -40,20 +49,13 @@ GL_VENDOR     = NVIDIA Corporation
 NOTE: glxgears also warns: `Running synchronized to the vertical refresh.  The framerate should be approximately the same as the monitor refresh rate. `
 
 RESULTS: 
- * baseline (both native): `~300 frames in 5.0 seconds = ~60 FPS`
- * arch / docker: same as baseline 
- * vm / docker: at most `295 frames in 5.0 seconds = 58.737 FPS`
-
-* `vm` native but *without* direct GPU access (i.e. using software MESA renderer) or `arch` & docker without drivers:
-```
-GL_RENDERER   = Gallium 0.4 on llvmpipe (LLVM 3.4, 128 bits)
-GL_VERSION    = 2.1 Mesa 10.1.3
-GL_VENDOR     = VMware, Inc.
-```
-
-RESULTS: 
- * `152 frames in 5.0 seconds = 30.367 FPS` or
- * `109 frames in 5.0 seconds = 21.659 FPS`
+ * `baseline` (arch/vm): `~300 frames in 5.0 seconds = ~60 FPS`
+ * `arch` / docker: same as baseline 
+ * `vm` / docker: at most `295 frames in 5.0 seconds = 58.737 FPS`
+ * `Gallium` (`vm` native but *without* direct GPU access (i.e. using software MESA renderer) or `arch` & docker without drivers):
+   * `152 frames in 5.0 seconds = 30.367 FPS` or
+   * `109 frames in 5.0 seconds = 21.659 FPS`
+   
 
 ## Using `glmark2 2012.08`:
 
@@ -79,8 +81,7 @@ Error: main: Could not initialize canvas
 ```
 
  * `arch` native / GPU
- off-screen: (glmark2 Score: 675)
-
+   * `off`-screen (glmark2 Score: `675`):
 ```
 [build] use-vbo=false: FPS: 781 FrameTime: 1.280 ms
 [build] use-vbo=true: FPS: 1177 FrameTime: 0.850 ms
@@ -113,9 +114,7 @@ Error: main: Could not initialize canvas
 [loop] fragment-steps=5:fragment-uniform=false:vertex-steps=5: FPS: 861 FrameTime: 1.161 ms
 [loop] fragment-steps=5:fragment-uniform=true:vertex-steps=5: FPS: 689 FrameTime: 1.451 ms
 ```
-
-on-screen (glmark2 Score: 58):
-
+   * `on`-screen (glmark2 Score: `58`):
 ```
 [build] use-vbo=false: FPS: 60 FrameTime: 16.667 ms
 [build] use-vbo=true: FPS: 60 FrameTime: 16.667 ms
@@ -150,8 +149,7 @@ on-screen (glmark2 Score: 58):
 ```
 
  * `arch` / docker / GPU:
- 
-off-screen (glmark2 Score: 676): 
+   * `off`-screen (glmark2 Score: `676`): 
 ```
 [build] use-vbo=false: FPS: 778 FrameTime: 1.285 ms
 [build] use-vbo=true: FPS: 1180 FrameTime: 0.847 ms
@@ -184,8 +182,7 @@ off-screen (glmark2 Score: 676):
 [loop] fragment-steps=5:fragment-uniform=false:vertex-steps=5: FPS: 863 FrameTime: 1.159 ms
 [loop] fragment-steps=5:fragment-uniform=true:vertex-steps=5: FPS: 690 FrameTime: 1.449 ms
 ```
-
-on-screen: (glmark2 Score: 420):
+   * `on`-screen: (glmark2 Score: `420`):
 ```
 [build] use-vbo=false: FPS: 613 FrameTime: 1.631 ms
 [build] use-vbo=true: FPS: 586 FrameTime: 1.706 ms
@@ -225,8 +222,7 @@ on-screen: (glmark2 Score: 420):
 ** Failed to set swap interval. Results may be bounded above by refresh rate.
 ```
 
-off-screen: (glmark2 Score: 297):
-
+   * `off`-screen: (glmark2 Score: `297`):
 ```
 [build] use-vbo=false: FPS: 264 FrameTime: 3.788 ms
 [build] use-vbo=true: FPS: 272 FrameTime: 3.676 ms
@@ -259,8 +255,7 @@ off-screen: (glmark2 Score: 297):
 [loop] fragment-steps=5:fragment-uniform=false:vertex-steps=5: FPS: 279 FrameTime: 3.584 ms
 [loop] fragment-steps=5:fragment-uniform=true:vertex-steps=5: FPS: 252 FrameTime: 3.968 ms
 ```
-
-on-screen: (glmark2 Score: 41):
+   * `on`-screen: (glmark2 Score: `41`):
 ```
 [build] use-vbo=false: FPS: 47 FrameTime: 21.277 ms
 [build] use-vbo=true: FPS: 46 FrameTime: 21.739 ms
@@ -299,11 +294,10 @@ on-screen: (glmark2 Score: 41):
 TODO
 ```
 
-
-NOTE: `GpuTest` needs even more OpenGL support and will also fail
-similarly after reporting a bunch of `function is no-op`'s.
-
 ### Using Gpu-Test 0.7.0 (URL?):
+
+NOTE: `GpuTest` needs even more OpenGL support and will also fail on VB similarly to `glmark2` 
+after reporting a bunch of `function is no-op`'s.
 
 CMD: `PATH/GpuTest-all.sh`:
 
