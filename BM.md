@@ -299,9 +299,9 @@ TODO
 NOTE: `GpuTest` needs even more OpenGL support and will also fail on VB similarly to `glmark2` 
 after reporting a bunch of `function is no-op`'s.
 
-CMD: `PATH/GpuTest-all.sh`:
+CMD: `...PATH.../GpuTest-all.sh`:
 
- * `arch` native / GPU
+ * `arch` baseline:
 ```
 Renderer: GeForce 9300 GS/PCIe/SSE2
 ApiVersion: 3.3.0 NVIDIA 340.76
@@ -323,7 +323,7 @@ PixMark Volplosion,1,60000,0,84
 ```
 
 
- * `arch` / docker / GPU
+ * `arch` docker 
 ```
 Renderer: GeForce 9300 GS/PCIe/SSE2
 ApiVersion: 3.3.0 NVIDIA 340.76
@@ -332,7 +332,6 @@ Height: 600
 Fullscreen: NO
 AntiAliasing: Off
 ```
-
 
 ```
 Module,AvgFPS,Duration,MaxGpuTemp,Score
@@ -367,7 +366,7 @@ PixMark Volplosion,0,60000,0,57
 
  * `vb` / Gallium: 
 ``` 
-TODO
+REDO 800x600
 ``` 
 
 
@@ -409,7 +408,7 @@ RESULTS:
   2520.0/sec: Scroll 100x100 pixels
   2490.0/sec: ShmPutImage 100x100 square
 ```
- * `vb` / baseline / GPU:
+ * `vb` / baseline :
 ```
 1530000.0/sec: Dot
  28000.0/sec: 100x100 rectangle
@@ -420,7 +419,7 @@ RESULTS:
    930.0/sec: ShmPutImage 100x100 square
 ```
 
- * `vb` / docker / GPU:
+ * `vb` / docker :
 ```
 1520000.0/sec: Dot
  25800.0/sec: 100x100 rectangle
@@ -431,9 +430,8 @@ RESULTS:
    882.0/sec: ShmPutImage 100x100 square
 ```
 
-
  
- * `vb` / Gallium (cutout): 
+ * `vb` / baseline / `Gallium` :
 ```
 1320000.0/sec: Dot
  21800.0/sec: 100x100 rectangle
