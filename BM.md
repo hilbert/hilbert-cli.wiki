@@ -19,9 +19,7 @@ loaded):
  * `docker`: X11 server and Benchmarking tools running in separate Docker containers, sharing X11 unix socket, with direct access to GPU  and LIBGL installed and setup.
  * `Gallium`: one of the above without direct GPU access drivers (via MESA)
 
-## Results:
-
-### glxgears
+## Using `glxgears`:
 
 * CMD: `glxgears -fullscreen -info`
 
@@ -54,12 +52,11 @@ GL_VERSION    = 2.1 Mesa 10.1.3
 GL_VENDOR     = VMware, Inc.
 ```
 
-RESULT: 
+RESULTS: 
  * `152 frames in 5.0 seconds = 30.367 FPS` or
  * `109 frames in 5.0 seconds = 21.659 FPS`
 
-
-### glmark2 2012.08 on `arch`:
+## Using `glmark2 2012.08`:
 
 CMD: 
  * off-screen: `glmark2 --annotate --off-screen`
@@ -80,7 +77,6 @@ Error: Error: Could not get a valid XVisualInfo!
 Error: Error: Couldn't create X Window!
 Error: main: Could not initialize canvas
 ```
-
 
  * `arch` native / GPU
  off-screen: (glmark2 Score: 675)
