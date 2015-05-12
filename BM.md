@@ -30,7 +30,7 @@ GL_VERSION    = 2.1 Chromium 1.9
 GL_VENDOR     = Humper
 ```
 
-* `vb` & `arch` / baseline & docker / *`Gallium`*
+* `vb` (baseline & docker) & `arch` (docker)  / **`Gallium`**
 
 ```
 GL_RENDERER   = Gallium 0.4 on llvmpipe (LLVM 3.4, 128 bits)
@@ -63,7 +63,8 @@ CMD:
  * off-screen: `glmark2 --annotate --off-screen`
  * on-screen: `glmark2 --annotate`
 
-NOTE: VB's LIBGL/kernel module has VERLY limited OpenGL support of direct rendering: it is not enough even for glmark2 (TODO: add links to VB issue reports!):
+NOTE: VB's LIBGL/kernel module has VERLY limited OpenGL support of direct rendering: it is not enough even for glmark2 
+(TODO: add links to VB issue reports!):
 
 ```
 Error: Glmark2 needs OpenGL(ES) version >= 2.0 to run (but version string is: '1.4 (2.1 NVIDIA-1.6.36)')!
@@ -400,6 +401,49 @@ PixMark Volplosion,0,60000,0,57
 ``` 
 REDO 800x600
 ``` 
+
+```
+Module: Triangle
+Score: 1104 points (FPS: 18)
+Settings:
+- 1280x1024 fullscreen
+- antialiasing: Off
+- duration: 60000 ms
+Renderer:
+- Gallium 0.4 on llvmpipe (LLVM 3.4, 128 bits)
+- OpenGL: 2.1 Mesa 10.1.3
+
+Module: Plot3D
+Score: 59 points (FPS: 0)
+Settings:
+- 1280x1024 fullscreen
+- antialiasing: Off
+- duration: 60000 ms
+Renderer:
+- Gallium 0.4 on llvmpipe (LLVM 3.4, 128 bits)
+- OpenGL: 2.1 Mesa 10.1.3
+
+Module: FurMark
+Score: 2 points (FPS: 0)
+Settings:
+- 1280x1024 fullscreen
+- antialiasing: Off
+- duration: 60000 ms
+Renderer:
+- Gallium 0.4 on llvmpipe (LLVM 3.4, 128 bits)
+- OpenGL: 2.1 Mesa 10.1.3
+
+Module: PixMark Volplosion
+Score: 2 points (FPS: 0)
+Settings:
+- 1280x1024 fullscreen
+- antialiasing: Off
+- duration: 60000 ms
+Renderer:
+- Gallium 0.4 on llvmpipe (LLVM 3.4, 128 bits)
+- OpenGL: 2.1 Mesa 10.1.3
+```
+
 
 
 ### x11perf
