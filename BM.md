@@ -40,12 +40,11 @@ GL_VENDOR     = NVIDIA Corporation
 NOTE: glxgears also warns: `Running synchronized to the vertical refresh.  The framerate should be approximately the same as the monitor refresh rate. `
 
 RESULTS: 
-* baseline (both native): `~300 frames in 5.0 seconds = ~60 FPS`
-* arch / docker: same as baseline 
-* vm / docker: at most `295 frames in 5.0 seconds = 58.737 FPS`
+ * baseline (both native): `~300 frames in 5.0 seconds = ~60 FPS`
+ * arch / docker: same as baseline 
+ * vm / docker: at most `295 frames in 5.0 seconds = 58.737 FPS`
 
- * `vm` native but *without* direct GPU access (i.e. using
-software MESA renderer) or `arch` & docker without drivers:
+* `vm` native but *without* direct GPU access (i.e. using software MESA renderer) or `arch` & docker without drivers:
 ```
 GL_RENDERER   = Gallium 0.4 on llvmpipe (LLVM 3.4, 128 bits)
 GL_VERSION    = 2.1 Mesa 10.1.3
@@ -62,13 +61,14 @@ CMD:
  * off-screen: `glmark2 --annotate --off-screen`
  * on-screen: `glmark2 --annotate`
 
-NOTE: VB's LIBGL/kernel module has VERLY limited OpenGL support of
-direct rendering: it is not enough even for glmark2 (TODO: add links to VB issue reports!):
+NOTE: VB's LIBGL/kernel module has VERLY limited OpenGL support of direct rendering: it is not enough even for glmark2 (TODO: add links to VB issue reports!):
+
 ```
 Error: Glmark2 needs OpenGL(ES) version >= 2.0 to run (but version string is: '1.4 (2.1 NVIDIA-1.6.36)')!
 ```
 
-`glmark2` therefore will fail under VB (in case of direct GPU access via vboxvideo) with
+`glmark2` therefore will fail under VB (in case of direct GPU access via vboxvideo) with the following:
+
 ```
 OpenGL Warning: glXChooseVisual: ignoring attribute 0x22
 OpenGL Warning: glXChooseFBConfig returning NULL, due to attrib=0x2, next=0x1
@@ -309,37 +309,66 @@ CMD: `PATH/GpuTest-all.sh`:
 
  * `arch` native / GPU
 ```
-Module,Renderer,ApiVersion,Width,Height,Fullscreen,AntiAliasing,AvgFPS,Duration,MaxGpuTemp,Score
+Renderer: GeForce 9300 GS/PCIe/SSE2
+ApiVersion: 3.3.0 NVIDIA 340.76
+Width: 800
+Height: 600
+Fullscreen: NO
+AntiAliasing: Off
+```
 
-Triangle,GeForce 9300 GS/PCIe/SSE2,3.3.0 NVIDIA 340.76,800,600,NO,Off,576,60000,0,34593
-Plot3D,GeForce 9300 GS/PCIe/SSE2,3.3.0 NVIDIA 340.76,800,600,NO,Off,23,60000,0,1409
-FurMark,GeForce 9300 GS/PCIe/SSE2,3.3.0 NVIDIA 340.76,800,600,NO,Off,2,60000,0,155
-GiMark,GeForce 9300 GS/PCIe/SSE2,3.3.0 NVIDIA 340.76,800,600,NO,Off,1,60000,0,101
-PixMark Piano,GeForce 9300 GS/PCIe/SSE2,3.3.0 NVIDIA 340.76,800,600,NO,Off,0,60000,0,31
-PixMark Volplosion,GeForce 9300 GS/PCIe/SSE2,3.3.0 NVIDIA 340.76,800,600,NO,Off,1,60000,0,84
+```
+Module,AvgFPS,Duration,MaxGpuTemp,Score
+
+Triangle,576,60000,0,34593
+Plot3D,23,60000,0,1409
+FurMark,2,60000,0,155
+GiMark,1,60000,0,101
+PixMark Piano,0,60000,0,31
+PixMark Volplosion,1,60000,0,84
 ```
 
 
  * `arch` / docker / GPU
 ```
-Module,Renderer,ApiVersion,Width,Height,Fullscreen,AntiAliasing,AvgFPS,Duration,MaxGpuTemp,Score
+Renderer: GeForce 9300 GS/PCIe/SSE2
+ApiVersion: 3.3.0 NVIDIA 340.76
+Width: 800
+Height: 600
+Fullscreen: NO
+AntiAliasing: Off
+```
 
-Triangle,GeForce 9300 GS/PCIe/SSE2,3.3.0 NVIDIA 340.76,800,600,NO,Off,577,60000,0,34651
-Plot3D,GeForce 9300 GS/PCIe/SSE2,3.3.0 NVIDIA 340.76,800,600,NO,Off,23,60000,0,1409
-FurMark,GeForce 9300 GS/PCIe/SSE2,3.3.0 NVIDIA 340.76,800,600,NO,Off,2,60000,0,155
-GiMark,GeForce 9300 GS/PCIe/SSE2,3.3.0 NVIDIA 340.76,800,600,NO,Off,1,60000,0,101
-PixMark Piano,GeForce 9300 GS/PCIe/SSE2,3.3.0 NVIDIA 340.76,800,600,NO,Off,0,60000,0,31
-PixMark Volplosion,GeForce 9300 GS/PCIe/SSE2,3.3.0 NVIDIA 340.76,800,600,NO,Off,1,60000,0,84
+
+```
+Module,AvgFPS,Duration,MaxGpuTemp,Score
+
+Triangle,577,60000,0,34651
+Plot3D,23,60000,0,1409
+FurMark,2,60000,0,155
+GiMark,1,60000,0,101
+PixMark Piano,0,60000,0,31
+PixMark Volplosion,1,60000,0,84
 ```
 
  * `arch` / docker / Gallium (note setting `LIBGL_` had no effect):
-```
-Module,Renderer,ApiVersion,Width,Height,Fullscreen,AntiAliasing,AvgFPS,Duration,MaxGpuTemp,Score
 
-Triangle,Gallium 0.4 on llvmpipe (LLVM 3.4, 128 bits),2.1 Mesa 10.1.3,800,600,NO,Off,54,60000,0,3262
-Plot3D,Gallium 0.4 on llvmpipe (LLVM 3.4, 128 bits),2.1 Mesa 10.1.3,800,600,NO,Off,4,60000,0,243
-FurMark,Gallium 0.4 on llvmpipe (LLVM 3.4, 128 bits),2.1 Mesa 10.1.3,800,600,NO,Off,0,60000,0,32
-PixMark Volplosion,Gallium 0.4 on llvmpipe (LLVM 3.4, 128 bits),2.1 Mesa 10.1.3,800,600,NO,Off,0,60000,0,57
+```
+Renderer: Gallium 0.4 on llvmpipe (LLVM 3.4, 128 bits)
+ApiVersion: 2.1 Mesa 10.1.3
+Width: 800
+Height: 600
+Fullscreen: NO
+AntiAliasing: Off
+```
+ 
+```
+Module,AvgFPS,Duration,MaxGpuTemp,Score
+
+Triangle,54,60000,0,3262
+Plot3D,4,60000,0,243
+FurMark,0,60000,0,32
+PixMark Volplosion,0,60000,0,57
 ``` 
 
  * `vb` / Gallium: 
@@ -351,8 +380,8 @@ TODO
 ### x11perf
 
 CMD: 
- * short: `x11perf -sync -repeat 1 -dot -line100 -rect100 -circle100 -scroll100 -shmput100 -ftext`
- * full: `x11perf -sync -repeat 1 -all`
+ * `short`: `x11perf -sync -repeat 1 -dot -line100 -rect100 -circle100 -scroll100 -shmput100 -ftext`
+ * `full`: `x11perf -sync -repeat 1 -all` (TODO: too long! :( )
 
 RESULTS:
  * `arch` native / GPU
@@ -368,24 +397,24 @@ RESULTS:
 
  * `arch` / docker / GPU
 ```
-200000000 reps @   0.0000 msec (23900000.0/sec): Dot
- 720000 reps @   0.0093 msec (108000.0/sec): 100x100 rectangle
- 20000000 reps @   0.0003 msec (3180000.0/sec): 100-pixel line
- 1000000 reps @   0.0061 msec (164000.0/sec): 100-pixel circle
- 24000000 reps @   0.0004 msec (2790000.0/sec): Char in 80-char line (6x13)
-  200000 reps @   0.0220 msec ( 45400.0/sec): Scroll 100x100 pixels
-   160000 reps @   0.0390 msec ( 25600.0/sec): ShmPutImage 100x100 square
+23900000.0/sec: Dot
+108000.0/sec: 100x100 rectangle
+3180000.0/sec: 100-pixel line
+164000.0/sec: 100-pixel circle
+2790000.0/sec: Char in 80-char line (6x13)
+ 45400.0/sec: Scroll 100x100 pixels
+ 25600.0/sec: ShmPutImage 100x100 square
 ```
 
  * `arch` / docker / Gallium:
 ```
-30000000 reps @   0.0002 msec (5370000.0/sec): Dot
- 25200 reps @   0.2288 msec (  4370.0/sec): 100x100 rectangle
-500000 reps @   0.0107 msec ( 93700.0/sec): 100-pixel line
-120000 reps @   0.0432 msec ( 23100.0/sec): 100-pixel circle
-2400000 reps @   0.0029 msec (341000.0/sec): Char in 80-char line (6x13)
-  20000 reps @   0.3965 msec (  2520.0/sec): Scroll 100x100 pixels
-    16000 reps @   0.4016 msec (  2490.0/sec): ShmPutImage 100x100 square
+5370000.0/sec: Dot
+  4370.0/sec: 100x100 rectangle
+ 93700.0/sec: 100-pixel line
+ 23100.0/sec: 100-pixel circle
+341000.0/sec: Char in 80-char line (6x13)
+  2520.0/sec: Scroll 100x100 pixels
+  2490.0/sec: ShmPutImage 100x100 square
 ```
 
  * `vb` / Gallium: 
