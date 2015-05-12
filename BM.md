@@ -13,8 +13,8 @@ Both hosts have X11, Docker and many packages installed.
  * GpuTest 0.7.0 (link?) // NOTE: no suitable OSX build for comparison :(
  * OpenArena (ver ?), Single-threaded
 
-## Setups (in all cases hosts have appropriate LIBGL installed and kernel modules
-loaded):
+## Setups (in all cases hosts have appropriate LIBGL installed and kernel modules loaded):
+
  * `baseline`: X11 and benchmarking tools running native on host
  * `docker`: X11 server and Benchmarking tools running in separate Docker containers, sharing X11 unix socket, with direct access to GPU  and LIBGL installed and setup.
  * `Gallium`: one of the above without direct GPU access drivers (via MESA)
@@ -149,9 +149,9 @@ on-screen (glmark2 Score: 58):
 [loop] fragment-steps=5:fragment-uniform=true:vertex-steps=5: FPS: 60 FrameTime: 16.667 ms
 ```
 
- * `arch` / docker / GPU
+ * `arch` / docker / GPU:
  
- 1. off-screen (glmark2 Score: 676): 
+off-screen (glmark2 Score: 676): 
 ```
 [build] use-vbo=false: FPS: 778 FrameTime: 1.285 ms
 [build] use-vbo=true: FPS: 1180 FrameTime: 0.847 ms
@@ -186,7 +186,6 @@ on-screen (glmark2 Score: 58):
 ```
 
 on-screen: (glmark2 Score: 420):
-
 ```
 [build] use-vbo=false: FPS: 613 FrameTime: 1.631 ms
 [build] use-vbo=true: FPS: 586 FrameTime: 1.706 ms
@@ -226,7 +225,7 @@ on-screen: (glmark2 Score: 420):
 ** Failed to set swap interval. Results may be bounded above by refresh rate.
 ```
 
-* off-screen: (glmark2 Score: 297)
+off-screen: (glmark2 Score: 297):
 
 ```
 [build] use-vbo=false: FPS: 264 FrameTime: 3.788 ms
@@ -261,10 +260,7 @@ on-screen: (glmark2 Score: 420):
 [loop] fragment-steps=5:fragment-uniform=true:vertex-steps=5: FPS: 252 FrameTime: 3.968 ms
 ```
 
-
-* on-screen: (glmark2 Score: 41)
-
-
+on-screen: (glmark2 Score: 41):
 ```
 [build] use-vbo=false: FPS: 47 FrameTime: 21.277 ms
 [build] use-vbo=true: FPS: 46 FrameTime: 21.739 ms
@@ -300,24 +296,21 @@ on-screen: (glmark2 Score: 420):
 
  * `vb` / Gallium: 
 ```
+TODO
 ```
-
-
 
 
 NOTE: `GpuTest` needs even more OpenGL support and will also fail
 similarly after reporting a bunch of `function is no-op`'s.
 
-### GpuTest:
+### Using Gpu-Test 0.7.0 (URL?):
 
-
-
-
-CMD: GpuTest-all, 800x600:
-
+CMD: `PATH/GpuTest-all.sh`:
 
  * `arch` native / GPU
 ```
+Module,Renderer,ApiVersion,Width,Height,Fullscreen,AntiAliasing,AvgFPS,Duration,MaxGpuTemp,Score
+
 Triangle,GeForce 9300 GS/PCIe/SSE2,3.3.0 NVIDIA 340.76,800,600,NO,Off,576,60000,0,34593
 Plot3D,GeForce 9300 GS/PCIe/SSE2,3.3.0 NVIDIA 340.76,800,600,NO,Off,23,60000,0,1409
 FurMark,GeForce 9300 GS/PCIe/SSE2,3.3.0 NVIDIA 340.76,800,600,NO,Off,2,60000,0,155
@@ -329,6 +322,8 @@ PixMark Volplosion,GeForce 9300 GS/PCIe/SSE2,3.3.0 NVIDIA 340.76,800,600,NO,Off,
 
  * `arch` / docker / GPU
 ```
+Module,Renderer,ApiVersion,Width,Height,Fullscreen,AntiAliasing,AvgFPS,Duration,MaxGpuTemp,Score
+
 Triangle,GeForce 9300 GS/PCIe/SSE2,3.3.0 NVIDIA 340.76,800,600,NO,Off,577,60000,0,34651
 Plot3D,GeForce 9300 GS/PCIe/SSE2,3.3.0 NVIDIA 340.76,800,600,NO,Off,23,60000,0,1409
 FurMark,GeForce 9300 GS/PCIe/SSE2,3.3.0 NVIDIA 340.76,800,600,NO,Off,2,60000,0,155
@@ -349,6 +344,7 @@ PixMark Volplosion,Gallium 0.4 on llvmpipe (LLVM 3.4, 128 bits),2.1 Mesa 10.1.3,
 
  * `vb` / Gallium: 
 ``` 
+TODO
 ``` 
 
 
@@ -358,17 +354,16 @@ CMD:
  * short: `x11perf -sync -repeat 1 -dot -line100 -rect100 -circle100 -scroll100 -shmput100 -ftext`
  * full: `x11perf -sync -repeat 1 -all`
 
-
-
+RESULTS:
  * `arch` native / GPU
 ```
-  200000000 reps @   0.0000 msec (25700000.0/sec): Dot
-  720000 reps @   0.0093 msec (108000.0/sec): 100x100 rectangle
- 20000000 reps @   0.0003 msec (3170000.0/sec): 100-pixel line
-  1000000 reps @   0.0060 msec (166000.0/sec): 100-pixel circle
- 24000000 reps @   0.0002 msec (4490000.0/sec): Char in 80-char line (6x13)
- 300000 reps @   0.0217 msec ( 46200.0/sec): Scroll 100x100 pixels
-  160000 reps @   0.0396 msec ( 25200.0/sec): ShmPutImage 100x100 square
+25700000.0/sec: Dot
+108000.0/sec: 100x100 rectangle
+3170000.0/sec: 100-pixel line
+166000.0/sec: 100-pixel circle
+4490000.0/sec: Char in 80-char line (6x13)
+46200.0/sec: Scroll 100x100 pixels
+25200.0/sec: ShmPutImage 100x100 square
 ```
 
  * `arch` / docker / GPU
