@@ -378,7 +378,8 @@ CMD:
  * `full`: `x11perf -sync -repeat 1 -all` (TODO: too long! :( )
 
 RESULTS:
- * `arch` native / GPU
+
+ * `arch` baseline / GPU
 ```
 25700000.0/sec: Dot
 108000.0/sec: 100x100 rectangle
@@ -388,7 +389,6 @@ RESULTS:
 46200.0/sec: Scroll 100x100 pixels
 25200.0/sec: ShmPutImage 100x100 square
 ```
-
  * `arch` / docker / GPU
 ```
 23900000.0/sec: Dot
@@ -399,7 +399,6 @@ RESULTS:
  45400.0/sec: Scroll 100x100 pixels
  25600.0/sec: ShmPutImage 100x100 square
 ```
-
  * `arch` / docker / Gallium:
 ```
 5370000.0/sec: Dot
@@ -410,10 +409,39 @@ RESULTS:
   2520.0/sec: Scroll 100x100 pixels
   2490.0/sec: ShmPutImage 100x100 square
 ```
-
- * `vb` / Gallium: 
+ * `vb` / baseline / GPU:
 ```
-TODO
+1530000.0/sec: Dot
+ 28000.0/sec: 100x100 rectangle
+344000.0/sec: 100-pixel line
+ 91900.0/sec: 100-pixel circle
+ 78800.0/sec: Char in 80-char line (6x13)
+   912.0/sec: Scroll 100x100 pixels
+   930.0/sec: ShmPutImage 100x100 square
+```
+
+ * `vb` / docker / GPU:
+```
+1520000.0/sec: Dot
+ 25800.0/sec: 100x100 rectangle
+229000.0/sec: 100-pixel line
+ 89000.0/sec: 100-pixel circle
+ 82500.0/sec: Char in 80-char line (6x13)
+  1010.0/sec: Scroll 100x100 pixels
+   882.0/sec: ShmPutImage 100x100 square
+```
+
+
+ 
+ * `vb` / Gallium (cutout): 
+```
+1320000.0/sec: Dot
+ 21800.0/sec: 100x100 rectangle
+325000.0/sec: 100-pixel line
+102000.0/sec: 100-pixel circle
+ 94300.0/sec: Char in 80-char line (6x13)
+  1010.0/sec: Scroll 100x100 pixels
+  1010.0/sec: ShmPutImage 100x100 square
 ``` 
  
  
