@@ -9,6 +9,7 @@
 
 * Alternatives to ssh X11-forwarding for Docker containers: http://stackoverflow.com/a/25334301
 * Docker Containers on the Desktop: https://blog.jessfraz.com/post/docker-containers-on-the-desktop/
+* Xpra: https://wiki.archlinux.org/index.php/Xpra
 * Xpra + Docker:  https://www.xpra.org/trac/wiki/Usage/Docker
 
 ## Skype / docker
@@ -25,4 +26,3 @@
 
 ## _Further_ (collections of) Dockerfiles:
 * TODO
-
