@@ -1,0 +1,28 @@
+# Here i would like to collect links related to the purpose of dockapp (dynamic desktop)
+
+## Existing competitors
+
+* Subuser - Securing the Linux desktop with Docker: https://github.com/subuser-security/subuser
+* Xpra + Docker: https://github.com/rogaha/docker-desktop
+
+## Desktop (**X11/Xephyr/Xpra/GUI**) & docker
+
+* Alternatives to ssh X11-forwarding for Docker containers: http://stackoverflow.com/a/25334301
+* Docker Containers on the Desktop: https://blog.jessfraz.com/post/docker-containers-on-the-desktop/
+* Xpra + Docker:  https://www.xpra.org/trac/wiki/Usage/Docker
+
+## Skype / docker
+* TODO
+
+## **Video**
+* TODO 
+
+## **Audio** (ALSA/PulseAudio or apulse):
+* TODO
+
+## **VirtualBox**-related
+* TODO
+
+## _Further_ (collections of) Dockerfiles:
+* TODO
+
