@@ -389,7 +389,7 @@ PixMark Volplosion | 1 | 60000 | 0 | 84
  * `arch` / docker / Gallium (note setting `LIBGL_` had no effect):
 
 Module   | AvgFPS | Duration | MaxGpuTemp | Score
-------   | ------ | -------- | ---------- | -----:
+------   | :----: | -------- | ---------- | -----:
 Triangle | 54     | 60000    | 0          | 3262
 Plot3D   | 4      | 60000    | 0          | 243
 FurMark  | 0      | 60000    | 0          | 32
@@ -400,10 +400,12 @@ PixMark Volplosion | 0 | 60000 | 0        | 57
 ** REDO IN WIN 800x600 **
 
 Renderer | ApiVersion | Width | Height | Fullscreen | AntiAliasing 
+-------- | ---------- | ----- | ------ | ---------- | ------------ 
 Gallium 0.4 on llvmpipe (LLVM 3.4, 128 bits) | 2.1 Mesa 10.1.3 | **1280** | **1024** | **YES** | Off
 
 
-Module | AvgFPS | Duration [ms] | Score [points]
+Module   | AvgFPS | Duration [ms] | Score [points]
+------   | :-----: | -------- | ---------- | -----:
 Triangle | 18 | 60000 | 1104
 Plot3D | 0 | 60000 | 59
 FurMark | 0 | 60000 | 2
