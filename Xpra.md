@@ -133,16 +133,18 @@ NOTE: `.xpra/Xorg.:100.log` contains the following :
 docker run -e USER --rm -it -a stdin -a stdout -a stderr  -v /etc/passwd:/etc/passwd:ro \
  -v /etc/shadow:/etc/shadow:ro -v /etc/group:/etc/group:ro -v /etc/localtime:/etc/localtime:ro \
  -v /etc/sudoers:/etc/sudoers:ro -v /etc/sudoers.d/:/etc/sudoers.d/:ro \
- -v /tmp/:/tmp/:rw -v /home/:/home/:rw \
-docker-desktop sudo su $USER
-* `Xpra in a container`: 
-```
-cd && XPRA_SOCKET_HOSTNAME=myhostname xpra --socket-dir=$HOME/.xpra start :100 --start-child=xterm --exit-with-children
+ -v /tmp/:/tmp/:rw -v /home/:/home/:rw docker-desktop sudo su $USER
 ```
 
-Note that setting a different socket-dir (e.g. `--socket-dir=/tmp/.xpra`) leads to creation of $HOME/.xpra with `Xorg.:ID.log` and `run-xpra`. 
+* testing the start of `Xpra` in that container: 
 
-In anycase xpra terminates & cleans-up shortly afterwards... `ps aux` shows a bunch of zombies (like `[xpra] <defunct>`) :(
+```
+XPRA_SOCKET_HOSTNAME=myhostname xpra --socket-dir=$HOME/.xpra start :100 --start-child=xterm --exit-with-children
+```
+
+Note that setting a different `socket-dir` (e.g. `--socket-dir=/tmp/.xpra`) still leads to the creation of `$HOME/.xpra` with `Xorg.:ID.log` and `run-xpra`. 
+
+In any case `xpra` terminates & cleans-up shortly afterwards... `ps aux` shows a bunch of zombies (like `[xpra] <defunct>`) :(
 
 _What is wrong?_
 
