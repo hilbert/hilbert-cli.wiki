@@ -346,17 +346,21 @@ after reporting a bunch of `function is no-op`'s.
 
 CMD: `...PATH.../GpuTest-all.sh`:
 
+unless otherwise stated GPU details are as follows:
+
+* on `arch`:
+
+Renderer | ApiVersion | Width| Height| Fullscreen | AntiAliasing
+GeForce 9300 GS/PCIe/SSE2| 3.3.0 NVIDIA 340.76| 800| 600| NO| Off
+
+
+* inside Ubuntu without direct rendering:
+
+Renderer | ApiVersion | Width | Height | Fullscreen | AntiAliasing
+Gallium 0.4 on llvmpipe (LLVM 3.4, 128 bits) | 2.1 Mesa 10.1.3 | 800 | 600 | NO | Off
+
+
  * `arch` baseline:
-
-Field | Value
-:------ | ------------------------:
-Renderer | GeForce 9300 GS/PCIe/SSE2
-ApiVersion | 3.3.0 NVIDIA 340.76
-Width | 800
-Height | 600
-Fullscreen | NO
-AntiAliasing | Off
-
 
 Module | AvgFPS | Duration | MaxGpuTemp | Score
 Triangle | 576 | 60000 | 0 | 34593
@@ -369,17 +373,6 @@ PixMark Volplosion | 1 | 60000 | 0 | 84
 
  * `arch` docker 
 
-Field | Value
-:------ | ------------------------:
-Renderer | GeForce 9300 GS/PCIe/SSE2
-ApiVersion | 3.3.0 NVIDIA 340.76
-Width | 800
-Height | 600
-Fullscreen | NO
-AntiAliasing | Off
-
-
-
 Module | AvgFPS | Duration | MaxGpuTemp | Score
 Triangle | 577 | 60000 | 0 | 34651
 Plot3D | 23 | 60000 | 0 | 1409
@@ -391,30 +384,18 @@ PixMark Volplosion | 1 | 60000 | 0 | 84
 
  * `arch` / docker / Gallium (note setting `LIBGL_` had no effect):
 
-Renderer | Gallium 0.4 on llvmpipe (LLVM 3.4, 128 bits)
-ApiVersion | 2.1 Mesa 10.1.3
-Width | 800
-Height | 600
-Fullscreen | NO
-AntiAliasing | Off
-
-
-Module | AvgFPS | Duration | MaxGpuTemp | Score
-Triangle | 54 | 60000 | 0 | 3262
-Plot3D | 4 | 60000 | 0 | 243
-FurMark | 0 | 60000 | 0 | 32
-PixMark Volplosion | 0 | 60000 | 0 | 57
+Module   | AvgFPS | Duration | MaxGpuTemp | Score
+Triangle | 54     | 60000    | 0          | 3262
+Plot3D   | 4      | 60000    | 0          | 243
+FurMark  | 0      | 60000    | 0          | 32
+PixMark Volplosion | 0 | 60000 | 0        | 57
 
  * `vb` / Gallium: 
 
 ** REDO IN WIN 800x600 **
 
-Renderer | Gallium 0.4 on llvmpipe (LLVM 3.4, 128 bits)
-ApiVersion | 2.1 Mesa 10.1.3
-Width | **1280**
-Height |  **1024**
-Fullscreen | **YES**
-AntiAliasing | Off
+Renderer | ApiVersion | Width | Height | Fullscreen | AntiAliasing 
+Gallium 0.4 on llvmpipe (LLVM 3.4, 128 bits) | 2.1 Mesa 10.1.3 | **1280** | **1024** | **YES** | Off
 
 
 Module | AvgFPS | Duration [ms] | Score [points]
@@ -422,6 +403,8 @@ Triangle | 18 | 60000 | 1104
 Plot3D | 0 | 60000 | 59
 FurMark | 0 | 60000 | 2
 PixMark Volplosion | 0 | 60000 | 2
+
+
 
 ### x11perf
 
