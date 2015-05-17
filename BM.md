@@ -25,26 +25,29 @@ Both hosts have X11, Docker and many packages installed.
 
 * `vb` baseline and docker:
 
-: --------- | :--------------:
-GL_RENDERER | Chromium
-GL_VERSION  | 2.1 Chromium 1.9
-GL_VENDOR   | Humper
+GL_ | Descr.
+:---------- | :--------------:
+RENDERER | Chromium
+VERSION  | 2.1 Chromium 1.9
+VENDOR   | Humper
 
 
 * `vb` (baseline & docker) & `arch` (docker)  / **`Gallium`**
 
-: ----------- | :--------------:
-GL_RENDERER   | Gallium 0.4 on llvmpipe (LLVM 3.4, 128 bits)
-GL_VERSION    | 2.1 Mesa 10.1.3
-GL_VENDOR     | VMware, Inc.
+GL_ | Descr.
+:------------ | :--------------:
+RENDERER   | Gallium 0.4 on llvmpipe (LLVM 3.4, 128 bits)
+VERSION    | 2.1 Mesa 10.1.3
+VENDOR     | VMware, Inc.
 
 
 * `arch` baseline and docker:
 
-: ----------- | :--------------:
-GL_RENDERER   | GeForce 9300 GS/PCIe/SSE2
-GL_VERSION    | 3.3.0 NVIDIA 340.76
-GL_VENDOR     | NVIDIA Corporation
+GL_ | Descr.
+:------------ | :--------------:
+RENDERER   | GeForce 9300 GS/PCIe/SSE2
+VERSION    | 3.3.0 NVIDIA 340.76
+VENDOR     | NVIDIA Corporation
 
 NOTE: glxgears also warns: `Running synchronized to the vertical refresh.  The framerate should be approximately the same as the monitor refresh rate. `
 
@@ -334,7 +337,7 @@ function | fragment-complexity=medium:fragment-steps=5 | 17 | 58.824 ms
 loop | fragment-loop=false:fragment-steps=5:vertex-steps=5 | 24 | 41.667 ms
 loop | fragment-steps=5:fragment-uniform=false:vertex-steps=5 | 25 | 40.000 ms
 loop | fragment-steps=5:fragment-uniform=true:vertex-steps=5 | 21 | 47.619 ms
-```
+
 
 ### Using Gpu-Test 0.7.0 (URL?):
 
@@ -345,6 +348,7 @@ CMD: `...PATH.../GpuTest-all.sh`:
 
  * `arch` baseline:
 
+Field | Value
 :------ | ------------------------:
 Renderer | GeForce 9300 GS/PCIe/SSE2
 ApiVersion | 3.3.0 NVIDIA 340.76
@@ -354,20 +358,18 @@ Fullscreen | NO
 AntiAliasing | Off
 
 
-```
 Module | AvgFPS | Duration | MaxGpuTemp | Score
-
-Triangle,576,60000,0,34593
-Plot3D,23,60000,0,1409
-FurMark,2,60000,0,155
-GiMark,1,60000,0,101
-PixMark Piano,0,60000,0,31
-PixMark Volplosion,1,60000,0,84
-```
+Triangle | 576 | 60000 | 0 | 34593
+Plot3D | 23 | 60000 | 0 | 1409
+FurMark | 2 | 60000 | 0 | 155
+GiMark | 1 | 60000 | 0 | 101
+PixMark Piano | 0 | 60000 | 0 | 31
+PixMark Volplosion | 1 | 60000 | 0 | 84
 
 
  * `arch` docker 
 
+Field | Value
 :------ | ------------------------:
 Renderer | GeForce 9300 GS/PCIe/SSE2
 ApiVersion | 3.3.0 NVIDIA 340.76
@@ -385,7 +387,7 @@ FurMark | 2 | 60000 | 0 | 155
 GiMark | 1 | 60000 | 0 | 101
 PixMark Piano | 0 | 60000 | 0 | 31
 PixMark Volplosion | 1 | 60000 | 0 | 84
-```
+
 
  * `arch` / docker / Gallium (note setting `LIBGL_` had no effect):
 
