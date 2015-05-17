@@ -4,6 +4,8 @@
 
 * Subuser - Securing the Linux desktop with Docker: https://github.com/subuser-security/subuser
 * Xpra + Docker: https://github.com/rogaha/docker-desktop
+* Gnome Sandbox app: https://wiki.gnome.org/Projects/SandboxedApps, https://wiki.gnome.org/Projects/SandboxedApps/Sandbox
+
 
 ## Desktop (**X11/Xephyr/Xpra/GUI**) & docker
 
@@ -11,6 +13,11 @@
 * Docker Containers on the Desktop: https://blog.jessfraz.com/post/docker-containers-on-the-desktop/
 * Xpra: https://wiki.archlinux.org/index.php/Xpra
 * Xpra + Docker:  https://www.xpra.org/trac/wiki/Usage/Docker
+
+## Docker:
+* Best practices for writing Dockerfiles: https://docs.docker.com/articles/dockerfile_best-practices/
+* Linking Containers Together: https://docs.docker.com/userguide/dockerlinks/
+
 
 ## Skype / docker
 * TODO
