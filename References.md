@@ -26,7 +26,7 @@
 * TODO 
 
 ## **Audio** (ALSA/PulseAudio or apulse):
-* TODO
+* PA/ALSA-wrapper (which is currently used for skype:i386): https://github.com/i-rinat/apulse.git 
 
 ## **VirtualBox**-related
 * TODO
