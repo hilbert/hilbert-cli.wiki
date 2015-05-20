@@ -13,6 +13,7 @@
 * Docker Containers on the Desktop: https://blog.jessfraz.com/post/docker-containers-on-the-desktop/
 * Xpra: https://wiki.archlinux.org/index.php/Xpra
 * Xpra + Docker:  https://www.xpra.org/trac/wiki/Usage/Docker
+* Google chrome with pepper flash and pulseaudio: https://github.com/ezmac/docker-chrome-pepper-pulseaudio.git
 
 ## Docker:
 * Best practices for writing Dockerfiles: https://docs.docker.com/articles/dockerfile_best-practices/
