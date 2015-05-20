@@ -5,7 +5,7 @@
 * Subuser - Securing the Linux desktop with Docker: https://github.com/subuser-security/subuser
 * Xpra + Docker: https://github.com/rogaha/docker-desktop
 * Gnome Sandbox app: https://wiki.gnome.org/Projects/SandboxedApps, https://wiki.gnome.org/Projects/SandboxedApps/Sandbox
-
+* Stevedore: containerize your development environments: https://github.com/jpetazzo/stevedore.git
 
 ## Desktop (**X11/Xephyr/Xpra/GUI**) & docker
 
