@@ -14,7 +14,7 @@
 * Xpra: https://wiki.archlinux.org/index.php/Xpra
 * Xpra + Docker:  https://www.xpra.org/trac/wiki/Usage/Docker
 * Google chrome with pepper flash and pulseaudio: https://github.com/ezmac/docker-chrome-pepper-pulseaudio.git
-* Sandboxing proprietary applications with Docker: http://www.jann.cc/2014/09/06/sandboxing_proprietary_applications_with_docker.html
+* Sandboxing proprietary applications with Docker (via VNC): http://www.jann.cc/2014/09/06/sandboxing_proprietary_applications_with_docker.html
 
 ## Docker:
 * Best practices for writing Dockerfiles: https://docs.docker.com/articles/dockerfile_best-practices/
