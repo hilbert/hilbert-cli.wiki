@@ -18,7 +18,7 @@
 ## Docker:
 * Best practices for writing Dockerfiles: https://docs.docker.com/articles/dockerfile_best-practices/
 * Linking Containers Together: https://docs.docker.com/userguide/dockerlinks/
-
+* phusion docker image (`:base` currently sits on top of this one): https://github.com/phusion/baseimage-docker.git
 
 ## Skype / docker
 * TODO
