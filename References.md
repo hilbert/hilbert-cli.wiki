@@ -47,3 +47,6 @@
 
 ### **X11**
 * Find a free X11 display number: http://stackoverflow.com/questions/2520704/find-a-free-x11-display-number
+
+### **Wayland** (*MIR*)
+* Wayland (display server protocol): http://en.wikipedia.org/wiki/Wayland_(display_server_protocol) 
