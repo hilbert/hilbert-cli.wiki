@@ -34,6 +34,7 @@
 ## **VirtualBox**-related
 * TODO
 
+
 ## _Further_ (collections of) Dockerfiles:
 * TODO
 
@@ -41,3 +42,8 @@
 ## Suitable Linux Platforms: 
 * boot2docker Linux
 * CoreOS: https://coreos.com
+
+## Misc
+
+### **X11**
+* Find a free X11 display number: http://stackoverflow.com/questions/2520704/find-a-free-x11-display-number
