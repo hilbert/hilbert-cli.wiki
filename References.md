@@ -16,6 +16,12 @@
 * Google chrome with pepper flash and pulseaudio: https://github.com/ezmac/docker-chrome-pepper-pulseaudio.git
 * Sandboxing proprietary applications with Docker (via VNC): http://www.jann.cc/2014/09/06/sandboxing_proprietary_applications_with_docker.html
 
+## Accelerated graphics/OpenGL/3D
+
+GLX forking:
+* VirtualGL: http://virtualgl.org/
+* Primus: https://github.com/amonakov/primus
+
 ## Docker:
 * Best practices for writing Dockerfiles: https://docs.docker.com/articles/dockerfile_best-practices/
 * Linking Containers Together: https://docs.docker.com/userguide/dockerlinks/
