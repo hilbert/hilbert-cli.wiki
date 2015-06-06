@@ -18,7 +18,6 @@
 * Sandboxing proprietary applications with Docker (via VNC): http://www.jann.cc/2014/09/06/sandboxing_proprietary_applications_with_docker.html
 * Container Cluster Manager from Google (http://kubernetes.io): https://github.com/googlecloudplatform/kubernetes
 
-
 ## Accelerated graphics/OpenGL/3D
 
 GLX forking:
@@ -53,6 +52,8 @@ GLX forking:
 * CoreOS: https://coreos.com
 
 ## Misc
+
+* Tool for creating identical machine images for multiple platforms from a single source configuration: https://github.com/mitchellh/packer
 
 ### **X11**
 * Find a free X11 display number: http://stackoverflow.com/questions/2520704/find-a-free-x11-display-number
