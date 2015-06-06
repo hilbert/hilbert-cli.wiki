@@ -16,6 +16,8 @@
 * Xpra + Docker:  https://www.xpra.org/trac/wiki/Usage/Docker
 * Google chrome with pepper flash and pulseaudio: https://github.com/ezmac/docker-chrome-pepper-pulseaudio.git
 * Sandboxing proprietary applications with Docker (via VNC): http://www.jann.cc/2014/09/06/sandboxing_proprietary_applications_with_docker.html
+* Container Cluster Manager from Google (http://kubernetes.io): https://github.com/googlecloudplatform/kubernetes
+
 
 ## Accelerated graphics/OpenGL/3D
 
@@ -27,7 +29,7 @@ GLX forking:
 * Best practices for writing Dockerfiles: https://docs.docker.com/articles/dockerfile_best-practices/
 * Linking Containers Together: https://docs.docker.com/userguide/dockerlinks/
 * phusion docker image (`:base` currently sits on top of this one): https://github.com/phusion/baseimage-docker.git
-* rkt - App Container runtime: https://github.com/coreos/rkt
+* App Container Specification and Tooling: https://github.com/appc/spec, rkt - App Container runtime: https://github.com/coreos/rkt
 
 ## Skype / docker
 * TODO
