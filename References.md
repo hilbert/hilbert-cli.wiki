@@ -56,3 +56,7 @@ GLX forking:
 
 ### **Wayland** (*MIR*)
 * Wayland (display server protocol): http://en.wikipedia.org/wiki/Wayland_(display_server_protocol) 
+
+### **Vagrant**
+* Vagrant Provisioning: http://docs.vagrantup.com/v2/provisioning/index.html
+* A minimal Ubuntu base image modified for Docker-friendliness http://phusion.github.io/baseimage-docker/ https://github.com/phusion/baseimage-docker
