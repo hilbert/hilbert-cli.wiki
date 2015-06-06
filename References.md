@@ -6,6 +6,7 @@
 * Xpra + Docker: https://github.com/rogaha/docker-desktop
 * Gnome Sandbox app: https://wiki.gnome.org/Projects/SandboxedApps, https://wiki.gnome.org/Projects/SandboxedApps/Sandbox
 * Stevedore: containerize your development environments: https://github.com/jpetazzo/stevedore.git
+* Qubes is an OS designed to provide strong security for desktop computing using Security by Compartmentalization approach (based on Xen): https://www.qubes-os.org/
 
 ## Desktop (**X11/Xephyr/Xpra/GUI**) & docker
 
