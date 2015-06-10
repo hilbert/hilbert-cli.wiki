@@ -4,9 +4,15 @@
 
 * Subuser - Securing the Linux desktop with Docker: https://github.com/subuser-security/subuser
 * Xpra + Docker: https://github.com/rogaha/docker-desktop
-* Gnome Sandbox app: https://wiki.gnome.org/Projects/SandboxedApps, https://wiki.gnome.org/Projects/SandboxedApps/Sandbox
+/SandboxedApps/Sandbox
 * Stevedore: containerize your development environments: https://github.com/jpetazzo/stevedore.git
 * Qubes is an OS designed to provide strong security for desktop computing using Security by Compartmentalization approach (based on Xen): https://www.qubes-os.org/
+
+### by different approach to packaging
+* Gnome Sandbox app: https://wiki.gnome.org/Projects/SandboxedApps, https://wiki.gnome.org/Projects
+* GNU Guix functional package manager: http://www.gnu.org/software/guix/manual/guix.html
+* Nix functional package manager and NixOS: http://nixos.org/nix/ http://nixos.org
+* GoboLinux redefined file system hierachie: http://www.gobolinux.org
 
 ## Desktop (**X11/Xephyr/Xpra/GUI**) & docker
 
