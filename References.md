@@ -13,8 +13,11 @@
 * GNU Guix functional package manager: http://www.gnu.org/software/guix/manual/guix.html
 * Nix functional package manager and NixOS: http://nixos.org/nix/ http://nixos.org
 * GoboLinux redefined file system hierachie: http://www.gobolinux.org
-* klik (packaging method: **1 app == 1 file**): https://en.wikipedia.org/wiki/Klik_(packaging_method) -> http://portablelinuxapps.org/
+* **Portable application creators**: https://en.wikipedia.org/wiki/Portable_application_creators
+* Packaging method: **1 app == 1 file**: klik ( https://en.wikipedia.org/wiki/Klik_(packaging_method) ) outdated with Portable Linux Apps ( http://portablelinuxapps.org/ )
+* Autopackage: https://en.wikipedia.org/wiki/Autopackage 
 * portable apps and SuperDebs (RUNZ in Super Ubuntu): https://en.wikipedia.org/wiki/Super_OS#RUNZ_Framework
+* Zero_Install (distributing and packaging software for multiple operating systems): https://en.wikipedia.org/wiki/Zero_Install
 
 ## Desktop (**X11/Xephyr/Xpra/GUI**) & docker
 
