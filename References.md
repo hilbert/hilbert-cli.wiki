@@ -45,6 +45,7 @@ GLX forking:
 ## **Audio** (ALSA/PulseAudio or apulse):
 * Found/detected audio devices: `dmesg | grep -i audio`, PCI devices: `sudo lspci | grep -i audio`
 * Check sound (ALSA) modules: `sudo lsmod | grep '^snd'` and devices: `ls -l /dev/snd`
+* AC'97 support: http://www.alsa-project.org/main/index.php/Matrix:Module-intel8x0
 * Advanced Linux Sound Architecture: https://wiki.archlinux.org/index.php/Advanced_Linux_Sound_Architecture
 * PA/ALSA-wrapper (which is currently used for skype:i386): https://github.com/i-rinat/apulse.git 
 * Vagrantfile: sound work on host Mac host and guest Ubuntu USING OSS4: https://github.com/GeoffreyPlitt/vagrant-audio
