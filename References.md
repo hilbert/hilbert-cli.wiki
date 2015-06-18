@@ -68,6 +68,7 @@ GLX forking:
 
 ### **X11**
 * Find a free X11 display number: http://stackoverflow.com/questions/2520704/find-a-free-x11-display-number
+* starting `Xorg` directly may lead to black inaccessible display whereas `startx` seems to work fine (http://www.x.org/archive/X11R6.8.1/doc/startx.1.html)
 
 ### **Wayland** (*MIR*)
 * Wayland (display server protocol): http://en.wikipedia.org/wiki/Wayland_(display_server_protocol) 
