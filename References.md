@@ -10,6 +10,7 @@
 
 ### by different approach to packaging
 * Gnome Sandbox app: https://wiki.gnome.org/Projects/SandboxedApps, https://wiki.gnome.org/Projects
+* Lightweight OS capability and sandbox framework (FreeBSD & ~Linux): https://www.cl.cam.ac.uk/research/security/capsicum/
 * GNU Guix functional package manager: http://www.gnu.org/software/guix/manual/guix.html
 * Nix functional package manager and NixOS: http://nixos.org/nix/ http://nixos.org
 * GoboLinux redefined file system hierachie: http://www.gobolinux.org
