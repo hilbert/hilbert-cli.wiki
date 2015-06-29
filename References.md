@@ -88,3 +88,4 @@ GLX forking:
 * Docker-friendly Vagrant base boxes: https://github.com/phusion/open-vagrant-boxes.git
 * A minimal Ubuntu base image modified for Docker-friendliness http://phusion.github.io/baseimage-docker/ https://github.com/phusion/baseimage-docker
 * Using vagrant to run virtual machines with desktop environment: http://stackoverflow.com/a/20024671
+* Vagrant reverse port forwarding: http://stackoverflow.com/q/16244601
