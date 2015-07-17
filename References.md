@@ -96,5 +96,6 @@ GLX forking:
 * rkt - App Container (https://github.com/appc/spec) runtime: https://github.com/coreos/rkt
 * CoreOS Vagrant: https://github.com/coreos/coreos-vagrant
 * Vagrant, Docker & CoreOS: https://ashleyclarke.me/vagrant-docker-coreos/
+* No VB GA/kernel modules in CoreOS: http://stackoverflow.com/a/22642197
 * CoreOS + Nvidia: http://tleyden.github.io/blog/2014/11/04/coreos-with-nvidia-cuda-gpu-drivers/
 * CoreOS + VB GA: https://registry.hub.docker.com/u/yungsang/coreos-vboxguest/ ?
