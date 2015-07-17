@@ -69,7 +69,6 @@ GLX forking:
 
 ## Suitable Linux Platforms: 
 * boot2docker Linux
-* CoreOS: https://coreos.com, (based on ChromeOS: https://github.com/coreos/scripts)
 
 ## Misc
 
@@ -89,5 +88,13 @@ GLX forking:
 * A minimal Ubuntu base image modified for Docker-friendliness http://phusion.github.io/baseimage-docker/ https://github.com/phusion/baseimage-docker
 * Using vagrant to run virtual machines with desktop environment: http://stackoverflow.com/a/20024671
 * Vagrant reverse port forwarding: http://stackoverflow.com/q/16244601
+
+
+### CoreOS:
+* CoreOS: https://coreos.com
+* Based on ChromeOS: https://github.com/coreos/scripts
+* rkt - App Container (https://github.com/appc/spec) runtime: https://github.com/coreos/rkt
 * CoreOS Vagrant: https://github.com/coreos/coreos-vagrant
 * Vagrant, Docker & CoreOS: https://ashleyclarke.me/vagrant-docker-coreos/
+* CoreOS + Nvidia: http://tleyden.github.io/blog/2014/11/04/coreos-with-nvidia-cuda-gpu-drivers/
+* CoreOS + VB GA: https://registry.hub.docker.com/u/yungsang/coreos-vboxguest/ ?
