@@ -20,6 +20,7 @@
 ## V4L & WebCam setup
  * https://wiki.archlinux.org/index.php/Webcam_setup
  * Linux UVC (USB Video Class Linux) driver and tools: http://www.ideasonboard.org/uvc/
+ * Linux USB Video Class (UVC) kernel driver: https://www.kernel.org/doc/Documentation/video4linux/uvcvideo.txt
  * Apple Built-in iSight may require (only in case of Linux running directly on MBP):  http://bersace03.free.fr/ift/
 
 ### My cameras (attached to Ubuntu 64 with VB GA / VB / MBP):
