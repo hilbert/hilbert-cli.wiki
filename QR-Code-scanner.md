@@ -31,6 +31,8 @@ http://blog.mafrog.info/lelectronique/raspberry-pi/lecture-de-code-a-barre-et-qr
  * Linux USB Video Class (UVC) kernel driver: https://www.kernel.org/doc/Documentation/video4linux/uvcvideo.txt
  * Apple Built-in iSight may require (only in case of Linux running directly on MBP):  http://bersace03.free.fr/ift/
  * Open Source Computer Vision Library: https://github.com/itseez/opencv
+ * Video4Linux2 (UV4L) for RPi: 
+http://blog.mafrog.info/lelectronique/raspberry-pi/installer-le-driver-video4linux2-uv4l/
 
 ### My cameras (attached to Ubuntu 64 with VB GA / VB / MBP):
  * Apple Built-in iSight (MBP ~2007)
