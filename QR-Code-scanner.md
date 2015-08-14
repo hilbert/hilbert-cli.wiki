@@ -20,6 +20,7 @@ http://blog.ayoungprogrammer.com/2013/07/tutorial-scanning-barcodes-qr-codes.htm
  * Real time QR Code / Bar code detection with webcam using OpenCV and ZBar: http://blog.ayoungprogrammer.com/2014/04/real-time-qr-code-bar-code-detection.html
  * Barcode and QR Code reader using OpenCV and ZBar: 
 https://github.com/rportugal/opencv-zbar
+ * detect a single QR code using OpenCV & Python & zbar: http://stackoverflow.com/q/28210912
 
 ## V4L & WebCam setup
  * The Webcam HOWTO: http://www.tldp.org/HOWTO/Webcam-HOWTO/
