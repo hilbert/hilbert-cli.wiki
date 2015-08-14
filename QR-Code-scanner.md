@@ -21,6 +21,8 @@ http://blog.ayoungprogrammer.com/2013/07/tutorial-scanning-barcodes-qr-codes.htm
  * Barcode and QR Code reader using OpenCV and ZBar: 
 https://github.com/rportugal/opencv-zbar
  * detect a single QR code using OpenCV & Python & zbar: http://stackoverflow.com/q/28210912
+ * QR-Code with OpenCV & zbar on RPi (in French): 
+http://blog.mafrog.info/lelectronique/raspberry-pi/lecture-de-code-a-barre-et-qr-code-avec-opencv-et-zbar-sur-raspberry-pi/
 
 ## V4L & WebCam setup
  * The Webcam HOWTO: http://www.tldp.org/HOWTO/Webcam-HOWTO/
