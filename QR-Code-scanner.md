@@ -22,7 +22,7 @@
  * Linux UVC (USB Video Class Linux) driver and tools: http://www.ideasonboard.org/uvc/
  * Apple Built-in iSight may require (only in case of Linux running directly on MBP):  http://bersace03.free.fr/ift/
 
-### My cameras (attached to VB Ubuntu 64 / MBP):
+### My cameras (attached to Ubuntu 64 with VB GA / VB / MBP):
  * Apple Built-in iSight (MBP ~2007)
    * Product ID: 0x8502
    * Vendor  ID: 0x05ac  (Apple Inc.) 
