@@ -15,6 +15,8 @@
  * http://zbar.sourceforge.net/
  * https://pypi.python.org/pypi/zbar
  * Installing and using ZBar in Linux (Gentoo/Sabayon) to scan bar codes with your Webcam: https://fitzcarraldoblog.wordpress.com/2012/10/05/installing-and-using-zbar-in-linux-to-scan-bar-codes-with-your-webcam/
+ * Scanning Barcodes / QR Codes with OpenCV using ZBar (on Windows): 
+http://blog.ayoungprogrammer.com/2013/07/tutorial-scanning-barcodes-qr-codes.html
  * Real time QR Code / Bar code detection with webcam using OpenCV and ZBar: http://blog.ayoungprogrammer.com/2014/04/real-time-qr-code-bar-code-detection.html
  * Barcode and QR Code reader using OpenCV and ZBar: 
 https://github.com/rportugal/opencv-zbar
