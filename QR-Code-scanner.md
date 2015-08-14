@@ -15,6 +15,7 @@
  * http://zbar.sourceforge.net/
  * https://pypi.python.org/pypi/zbar
  * Installing and using ZBar in Linux (Gentoo/Sabayon) to scan bar codes with your Webcam: https://fitzcarraldoblog.wordpress.com/2012/10/05/installing-and-using-zbar-in-linux-to-scan-bar-codes-with-your-webcam/
+ * Real time QR Code / Bar code detection with webcam using OpenCV and ZBar: http://blog.ayoungprogrammer.com/2014/04/real-time-qr-code-bar-code-detection.html
 
 
 ## V4L & WebCam setup
@@ -23,6 +24,7 @@
  * Linux UVC (USB Video Class Linux) driver and tools: http://www.ideasonboard.org/uvc/
  * Linux USB Video Class (UVC) kernel driver: https://www.kernel.org/doc/Documentation/video4linux/uvcvideo.txt
  * Apple Built-in iSight may require (only in case of Linux running directly on MBP):  http://bersace03.free.fr/ift/
+ * Open Source Computer Vision Library: https://github.com/itseez/opencv
 
 ### My cameras (attached to Ubuntu 64 with VB GA / VB / MBP):
  * Apple Built-in iSight (MBP ~2007)
