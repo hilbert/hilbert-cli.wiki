@@ -14,3 +14,8 @@
 ## ZBar bar code reader 
  * http://zbar.sourceforge.net/
  * https://pypi.python.org/pypi/zbar
+ * Installing and using ZBar in Linux (Gentoo/Sabayon) to scan bar codes with your Webcam: https://fitzcarraldoblog.wordpress.com/2012/10/05/installing-and-using-zbar-in-linux-to-scan-bar-codes-with-your-webcam/
+
+
+## V4L & WebCam setup
+ * https://wiki.archlinux.org/index.php/Webcam_setup
