@@ -20,9 +20,10 @@
 ## V4L & WebCam setup
  * https://wiki.archlinux.org/index.php/Webcam_setup
  * Linux UVC (USB Video Class Linux) driver and tools: http://www.ideasonboard.org/uvc/
+ * Apple Built-in iSight may require (only in case of Linux running directly on MBP): https://launchpad.net/isight-firmware-tools 
 
 ### My cameras (attached to VB Ubuntu 64 / MBP):
- * Built-in iSight (MBP ~2007)
+ * Apple Built-in iSight (MBP ~2007)
    * Product ID: 0x8502
    * Vendor  ID: 0x05ac  (Apple Inc.) 
  * Classic Silver (With 4 leds) 
