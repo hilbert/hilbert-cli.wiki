@@ -18,6 +18,7 @@
 
 
 ## V4L & WebCam setup
+ * The Webcam HOWTO: http://www.tldp.org/HOWTO/Webcam-HOWTO/
  * https://wiki.archlinux.org/index.php/Webcam_setup
  * Linux UVC (USB Video Class Linux) driver and tools: http://www.ideasonboard.org/uvc/
  * Linux USB Video Class (UVC) kernel driver: https://www.kernel.org/doc/Documentation/video4linux/uvcvideo.txt
