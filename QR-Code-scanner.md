@@ -19,3 +19,51 @@
 
 ## V4L & WebCam setup
  * https://wiki.archlinux.org/index.php/Webcam_setup
+
+
+### My cameras (attached to VB Ubuntu 64 / MBP):
+ * Built-in iSight (MBP ~2007)
+   * Product ID: 0x8502
+   * Vendor  ID: 0x05ac  (Apple Inc.) 
+ * Classic Silver (With 4 leds) 
+   * Product ID: 0x300c
+   * Vendor ID:	0x06f8
+
+```
+~$ dmesg
+[   44.200213] Linux video capture interface: v2.00
+[   47.056250] uvcvideo: Found UVC 1.00 device Built-in iSight (05ac:8502)
+[   47.152378] input: Built-in iSight as /devices/pci0000:00/0000:00:0b.0/usb1/1-1/1-1:1.0/input/input7
+[   47.160091] uvcvideo: Found UVC 1.00 device Classic Silver (06f8:300c)
+[   47.228787] input: Classic Silver as /devices/pci0000:00/0000:00:0b.0/usb1/1-2/1-2:1.0/input/input8
+[   47.228787] usbcore: registered new interface driver uvcvideo
+
+~$ lsusb
+Bus 001 Device 003: ID 06f8:300c Guillemot Corp. 
+Bus 001 Device 002: ID 05ac:8502 Apple, Inc. Built-in iSight
+
+~$ lsmod
+uvcvideo               80885  0 
+videobuf2_vmalloc      13216  1 uvcvideo
+videobuf2_memops       13362  1 videobuf2_vmalloc
+videobuf2_core         40664  1 uvcvideo
+videodev              134688  2 uvcvideo,videobuf2_core
+video                  19476  0 
+
+~$ ls /dev /dev/v4l
+crw-rw----+ 1 root video 81, 0 Aug 14 17:49 /dev/video0
+crw-rw----+ 1 root video 81, 1 Aug 14 17:49 /dev/video1
+
+/dev/v4l/by-id:
+lrwxrwxrwx 1 root root 12 Aug 14 17:49 usb-Apple_Inc._Built-in_iSight_D06230E402E6E759__03.01_-video-index0 -> ../../video0
+lrwxrwxrwx 1 root root 12 Aug 14 17:49 usb-Guillemot_Corporation_Classic_Silver-video-index0 -> ../../video1
+
+/dev/v4l/by-path:
+lrwxrwxrwx 1 root root 12 Aug 14 17:49 pci-0000:00:0b.0-usb-0:1:1.0-video-index0 -> ../../video0
+lrwxrwxrwx 1 root root 12 Aug 14 17:49 pci-0000:00:0b.0-usb-0:2:1.0-video-index0 -> ../../video1
+```
+
+
+
+### Raspberry Pi NOIR Camera Module / Raspberry Pi B
+ * todo ? ...
