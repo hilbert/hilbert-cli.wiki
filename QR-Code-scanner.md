@@ -88,4 +88,13 @@ lrwxrwxrwx 1 root root 12 Aug 14 17:49 pci-0000:00:0b.0-usb-0:2:1.0-video-index0
 # Problems:
  * my cameras seem to work with problems under VB (&GA): 
 only a few upper camera scan-lines appear when streaming video to display (mostly blank video is displayed). 
-Anybody managed to make use of webcam under VB?  
+Anybody managed to make use of webcam under VB?
+What to try: 
+ 1. attach webcam 
+ 2. setup filter for VB 
+ 3. reboot VM 
+ 4. check that webcam was recognized by V4L (as above)
+ 5. install guvcview & zbar-tools (Ubuntu)
+ 6. check what `guvcview` streams & displays (my problem: distorted & incomplete)
+ 7. zbarcam should also stream video & be able to scan most of codes (including QR Code) in runtime
+
