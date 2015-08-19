@@ -93,10 +93,10 @@ What to try:
 
  1. attach webcam 
  1. setup filter for VB 
+ 1. install `guvcview`
+ 1. install zbar (i.e. `zbar-tools` under Ubuntu)
  1. reboot VM 
  1. check that webcam was recognized by V4L (as above)
- 1. install `guvcview`
  1. check what `guvcview` streams & displays (my problem: distorted & incomplete)
- 1. install zbar (i.e. `zbar-tools` under Ubuntu)
  1. `zbarcam` should also stream video & be able to scan most of codes (including QR Code) in runtime
 
