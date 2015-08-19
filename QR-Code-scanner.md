@@ -1,17 +1,23 @@
 # QR-Code
-* http://www.qrcode.com/en/index.html
-* https://en.wikipedia.org/wiki/QR_code
+
+ * http://www.qrcode.com/en/index.html
+ * https://en.wikipedia.org/wiki/QR_code
 
 # Software:
 
-## Zebra Crossing
-* JavaScript QRCode reader for HTML5 enabled browser: https://github.com/LazarSoft/jsqrcode (Demo: http://webqr.com)
-* ZXing ("Zebra Crossing"): https://github.com/zxing/zxing (in Java!)
-* A quick and dirty Python wrapper for the ZXing: https://github.com/oostendo/python-zxing
-* ZXing C++ Port: https://github.com/glassechidna/zxing-cpp
-* Qt wrapper library for the ZXing decoding library: http://sourceforge.net/projects/qzxing/
+## Linux WebCam setup (V4L)
 
-## ZBar bar code reader 
+ * The Webcam HOWTO: http://www.tldp.org/HOWTO/Webcam-HOWTO/
+ * https://wiki.archlinux.org/index.php/Webcam_setup
+ * Linux UVC (USB Video Class Linux) driver and tools: http://www.ideasonboard.org/uvc/
+ * Linux USB Video Class (UVC) kernel driver: https://www.kernel.org/doc/Documentation/video4linux/uvcvideo.txt
+ * Apple Built-in iSight may require (only in case of Linux running directly on MBP):  http://bersace03.free.fr/ift/
+ * Open Source Computer Vision Library: https://github.com/itseez/opencv
+ * Video4Linux2 (UV4L) for RPi: 
+http://blog.mafrog.info/lelectronique/raspberry-pi/installer-le-driver-video4linux2-uv4l/
+
+## ZBar bar code reader
+
  * http://zbar.sourceforge.net/
  * https://pypi.python.org/pypi/zbar
  * Installing and using ZBar in Linux (Gentoo/Sabayon) to scan bar codes with your Webcam: https://fitzcarraldoblog.wordpress.com/2012/10/05/installing-and-using-zbar-in-linux-to-scan-bar-codes-with-your-webcam/
@@ -24,17 +30,17 @@ https://github.com/rportugal/opencv-zbar
  * QR-Code with OpenCV & zbar on RPi (in French): 
 http://blog.mafrog.info/lelectronique/raspberry-pi/lecture-de-code-a-barre-et-qr-code-avec-opencv-et-zbar-sur-raspberry-pi/
 
-## V4L & WebCam setup
- * The Webcam HOWTO: http://www.tldp.org/HOWTO/Webcam-HOWTO/
- * https://wiki.archlinux.org/index.php/Webcam_setup
- * Linux UVC (USB Video Class Linux) driver and tools: http://www.ideasonboard.org/uvc/
- * Linux USB Video Class (UVC) kernel driver: https://www.kernel.org/doc/Documentation/video4linux/uvcvideo.txt
- * Apple Built-in iSight may require (only in case of Linux running directly on MBP):  http://bersace03.free.fr/ift/
- * Open Source Computer Vision Library: https://github.com/itseez/opencv
- * Video4Linux2 (UV4L) for RPi: 
-http://blog.mafrog.info/lelectronique/raspberry-pi/installer-le-driver-video4linux2-uv4l/
+## Zebra Crossing
 
-### My cameras (attached to Ubuntu 64 with VB GA / VB / MBP):
+* JavaScript QRCode reader for HTML5 enabled browser: https://github.com/LazarSoft/jsqrcode (Demo: http://webqr.com)
+* ZXing ("Zebra Crossing"): https://github.com/zxing/zxing (in Java!)
+* A quick and dirty Python wrapper for the ZXing: https://github.com/oostendo/python-zxing
+* ZXing C++ Port: https://github.com/glassechidna/zxing-cpp
+* Qt wrapper library for the ZXing decoding library: http://sourceforge.net/projects/qzxing/
+
+
+# HW: (my cameras attached to Ubuntu 64 with VB GA / VB / MBP):
+
  * Apple Built-in iSight (MBP ~2007)
    * Product ID: 0x8502
    * Vendor  ID: 0x05ac  (Apple Inc.) 
@@ -76,7 +82,10 @@ lrwxrwxrwx 1 root root 12 Aug 14 17:49 pci-0000:00:0b.0-usb-0:1:1.0-video-index0
 lrwxrwxrwx 1 root root 12 Aug 14 17:49 pci-0000:00:0b.0-usb-0:2:1.0-video-index0 -> ../../video1
 ```
 
+ * TODO: Raspberry Pi NOIR Camera Module / Raspberry Pi B
 
 
-### Raspberry Pi NOIR Camera Module / Raspberry Pi B
- * todo ? ...
+# Problems:
+ * my cameras seem to work with problems under VB (&GA): 
+only a few upper camera scan-lines appear when streaming video to display (mostly blank video is displayed). 
+Anybody managed to make use of webcam under VB?  
