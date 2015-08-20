@@ -15,6 +15,9 @@
  * Open Source Computer Vision Library: https://github.com/itseez/opencv
  * Video4Linux2 (UV4L) for RPi: 
 http://blog.mafrog.info/lelectronique/raspberry-pi/installer-le-driver-video4linux2-uv4l/
+ * VLC can capture & stream video: http://blog.raphinou.com/2007/08/building-webcam-recorder-with-vlc-ion.html
+ * VLC can be controlled via Python: http://mih.voxindeserto.de/vlc_movieoverlays.html
+
 
 ## ZBar bar code reader
 
