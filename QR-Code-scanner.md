@@ -54,6 +54,14 @@ http://blog.mafrog.info/lelectronique/raspberry-pi/lecture-de-code-a-barre-et-qr
  * Classic Silver (With 4 leds) 
    * Product ID: 0x300c
    * Vendor ID:	0x06f8
+   * i managed to make use of it (on ArchLinux) as follows:
+```
+v4l2ucp # tweak camera settings
+export LD_PRELOAD=/usr/lib/libv4l/v4l2convert.so
+zbarcam --verbose=5 --raw # could detect and recognize my testing QR-Code
+```
+
+
 
 ```
 ~$ dmesg
@@ -102,7 +110,7 @@ What to try:
 
  1. attach webcam 
  1. setup filter for VB 
- 1. install `guvcview`
+ 1. install `guvcview` (or maybe `v4l-utils` / `v4l2ucp`)
  1. install zbar (i.e. `zbar-tools` under Ubuntu)
  1. reboot VM 
  1. check that webcam was recognized by V4L (as above)
