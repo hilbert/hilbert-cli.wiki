@@ -11,6 +11,7 @@
  * https://wiki.archlinux.org/index.php/Webcam_setup
  * Linux UVC (USB Video Class Linux) driver and tools: http://www.ideasonboard.org/uvc/
  * Linux USB Video Class (UVC) kernel driver: https://www.kernel.org/doc/Documentation/video4linux/uvcvideo.txt
+ * Video for Linux Two API Specification: http://www.linuxtv.org/downloads/legacy/video4linux/API/V4L2_API/spec/index.html
  * Apple Built-in iSight may require (only in case of Linux running directly on MBP):  http://bersace03.free.fr/ift/
  * Open Source Computer Vision Library: https://github.com/itseez/opencv
  * Video4Linux2 (UV4L) for RPi: 
@@ -89,6 +90,8 @@ lrwxrwxrwx 1 root root 12 Aug 14 17:49 pci-0000:00:0b.0-usb-0:2:1.0-video-index0
 ```
 
  * TODO: Raspberry Pi NOIR Camera Module / Raspberry Pi B
+   * http://www.ics.com/blog/raspberry-pi-camera-module
+
 
 
 # Problems:
@@ -105,4 +108,3 @@ What to try:
  1. check that webcam was recognized by V4L (as above)
  1. check what `guvcview` streams & displays (my problem: distorted & incomplete)
  1. `zbarcam` should also stream video & be able to scan most of codes (including QR Code) in runtime
-
