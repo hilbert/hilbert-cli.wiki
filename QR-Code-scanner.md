@@ -98,7 +98,14 @@ lrwxrwxrwx 1 root root 12 Aug 14 17:49 pci-0000:00:0b.0-usb-0:2:1.0-video-index0
 ```
 
  * TODO: Raspberry Pi NOIR Camera Module / Raspberry Pi B
-   * http://www.ics.com/blog/raspberry-pi-camera-module
+   * The Raspberry Pi Camera Module & V4L2 Drivers: http://www.ics.com/blog/raspberry-pi-camera-module
+   * User Space V4L Driver (UV4L) on Raspbian: 
+http://www.linux-projects.org/modules/sections/index.php?op=viewarticle&artid=14
+   * Pi NoIR: https://www.raspberrypi.org/blog/whats-that-blue-thing-doing-here/
+   * Using Zbarcam & scrot here is how to take a screenshot into a file named after the code detected by `zbar`:
+```
+zbarcam --raw --prescale=640x480 --nodisplay | xargs -n 1 -L 1 --no-run-if-empty -I '{}' scrot -cd 5 'SCROT_{}.png'
+```
 
 
 
@@ -116,3 +123,5 @@ What to try:
  1. check that webcam was recognized by V4L (as above)
  1. check what `guvcview` streams & displays (my problem: distorted & incomplete)
  1. `zbarcam` should also stream video & be able to scan most of codes (including QR Code) in runtime
+
+ * Raspberry Pi would freeze upon activating a camera module: RPi seems to need much more power when camera module is used - i switched from powering via a standard USB port to RPi native power adapter with 5V & 1.2A... and it works!
