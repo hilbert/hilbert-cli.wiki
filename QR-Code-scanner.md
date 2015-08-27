@@ -125,3 +125,8 @@ What to try:
  1. `zbarcam` should also stream video & be able to scan most of codes (including QR Code) in runtime
 
  * Raspberry Pi would freeze upon activating a camera module: RPi seems to need much more power when camera module is used - i switched from powering via a standard USB port to RPi native power adapter with 5V & 1.2A... and it works!
+
+ * My experiments indicate that the environment / light conditions are important for reliable images delivery  of enough quality for QR-Code recognition. 
+   * Lens with (auto)-focus? f/number? (RPi NoIR has to be extended: http://www.truetex.com/raspberrypi)
+   * Lighting conditions? Sensor sensitivity & Lens thoughtput is to be considered. RPi NoIR: https://www.raspberrypi.org/forums/viewtopic.php?f=43&t=60103
+   * waving tickets in front of a webcam will probably work unrelyably... we may need some physical setup with fixed lighting & focus distance (e.g. some vertical dia-film-like shaft/box for tickets?)
