@@ -129,5 +129,8 @@ What to try:
  * My experiments indicate that the environment / light conditions are important for reliable images delivery  of enough quality for QR-Code recognition. 
    * Lens with (auto)-focus? f/number? (RPi NoIR has to be extended: http://www.truetex.com/raspberrypi)
    * Lighting conditions? Sensor sensitivity & Lens thoughtput is to be considered. RPi NoIR may require IR Illumination at ~880 nm
-   * Basics of IR Photography: http://www.ir-photo.net/ir_imaging.html
    * waving tickets in front of a webcam will probably work unreliably... we may need some physical setup with fixed lighting & focus distance (e.g. some vertical dia-film-like shaft/box for tickets?)
+
+ * NIR / low light environment:
+   * Basics of IR Photography: http://www.ir-photo.net/ir_imaging.html
+   * Near IR setup: http://wiki.nuigroup.com/Cameras
