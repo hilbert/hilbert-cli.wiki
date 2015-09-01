@@ -3,6 +3,11 @@
  * http://www.qrcode.com/en/index.html
  * https://en.wikipedia.org/wiki/QR_code
 
+## Sample QR code with "logo":
+ * Original bogus sample url: http://supernova.eso.org/visitor/somefolder/8509384530
+ * corresponding shorted url: http://goo.gl/MbGds5
+ * Resulting QR code with "logo": (http://www.mathematik.uni-kl.de/~motsak/files/qrcode.png)
+
 # Software:
 
 ## Linux WebCam setup (V4L)
