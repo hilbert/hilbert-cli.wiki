@@ -114,8 +114,9 @@ zbarcam --raw --prescale=640x480 --nodisplay | xargs -n 1 -L 1 --no-run-if-empty
 ## Connection with Web Applications:
  * Web Application uses `WebSockets` (e.g. acts as a network client): http://www.mathematik.uni-kl.de/~motsak/files/web-test.html
  * QR-code provider server can be created with the use of `websockify` as follows:
-   * `websockify --wrap-mode=respawn 1234 -- bash -c "LD_PRELOAD=/usr/lib/libv4l/v4l2convert.so zbarcam -q --prescale=640x480 --raw | netcat -l -p 1234"`
-   * 
+   * with OpenBSD netcat: `websockify --wrap-mode=respawn 1234 -- bash -c 'zbarcam -q --raw --prescale=640x480 --nodisplay | netcat -q -1 -k -l 1234'`
+   * NOTE: GNU netcat can also be used as follows: `| netcat -l -p 1234'`
+   * NOTE: `zbarcam` may require the following prefix: `LD_PRELOAD=/usr/lib/libv4l/v4l2convert.so` (which may also depend on your system)
   
 
 
@@ -127,11 +128,11 @@ What to try:
 
  1. attach webcam 
  1. setup filter for VB 
- 1. install `guvcview` (or maybe `v4l-utils` / `v4l2ucp`)
+ 1. install `guvcview` (or maybe `v4l-utils` / `v4l2ucp` / `qv4l2`)
  1. install zbar (i.e. `zbar-tools` under Ubuntu)
  1. reboot VM 
  1. check that webcam was recognized by V4L (as above)
- 1. check what `guvcview` streams & displays (my problem: distorted & incomplete)
+ 1. check what `guvcview`/`v4l2ucp`/`qv4l2`/`vlc` streams & displays (my problem: distorted & incomplete)
  1. `zbarcam` should also stream video & be able to scan most of codes (including QR Code) in runtime
 
 It seems that VB USB still does not work (see https://www.virtualbox.org/ticket/242 https://www.virtualbox.org/ticket/13728):
