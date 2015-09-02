@@ -111,7 +111,12 @@ http://www.linux-projects.org/modules/sections/index.php?op=viewarticle&artid=14
 ```
 zbarcam --raw --prescale=640x480 --nodisplay | xargs -n 1 -L 1 --no-run-if-empty -I '{}' scrot -cd 5 'SCROT_{}.png'
 ```
-
+## Connection with Web Applications:
+ * Web Application uses `WebSockets` (e.g. acts as a network client): http://www.mathematik.uni-kl.de/~motsak/files/web-test.html
+ * QR-code provider server can be created with the use of `websockify` as follows:
+   * `websockify --wrap-mode=respawn 1234 -- bash -c "LD_PRELOAD=/usr/lib/libv4l/v4l2convert.so zbarcam -q --prescale=640x480 --raw | netcat -l -p 1234"`
+   * 
+  
 
 
 # Problems:
@@ -128,6 +133,12 @@ What to try:
  1. check that webcam was recognized by V4L (as above)
  1. check what `guvcview` streams & displays (my problem: distorted & incomplete)
  1. `zbarcam` should also stream video & be able to scan most of codes (including QR Code) in runtime
+
+It seems that VB USB still does not work (see https://www.virtualbox.org/ticket/242 https://www.virtualbox.org/ticket/13728):
+```
+Webcams will always have limited support as USB devices because when using the isochronous protocol, there are very strict timing constraints which can't be fulfilled in virtualized environments.
+```
+**But** recent VB (>= 4.3.30) running on a recent OS (e.g. OSX >= 10.7) can currently recognise _some_ webcams under `Devices/WebCameras` and properly work with them!
 
  * Raspberry Pi would freeze upon activating a camera module: RPi seems to need much more power when camera module is used - i switched from powering via a standard USB port to RPi native power adapter with 5V & 1.2A... and it works!
 
