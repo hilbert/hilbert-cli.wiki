@@ -8,6 +8,8 @@
  * corresponding shorted url: http://goo.gl/MbGds5
  * Resulting QR code with "logo": ![Resulting sample QR code](http://www.mathematik.uni-kl.de/~motsak/files/qrcode.png)
 
+ * other ideas for design QR codes: http://vecg.cs.ucl.ac.uk/Projects/SmartGeometry/halftone_QR/halftoneQR_sigga13.html (halftone QR codes)
+
 # Software:
 
 ## Linux WebCam setup (V4L)
