@@ -1,8 +1,9 @@
 # Free Open Source Network & Host & Apps monitoring solutions with WEB interface
 
 ## Overviews:
- * http://www.linuxscrew.com/2012/03/22/linux-monitoring-tools/
- * https://en.wikipedia.org/wiki/Comparison_of_network_monitoring_systems
+* http://www.linuxscrew.com/2012/03/22/linux-monitoring-tools/
+* https://en.wikipedia.org/wiki/Comparison_of_network_monitoring_systems
+* https://en.wikipedia.org/wiki/System_monitor
 
 ## Nagios 
 
@@ -53,18 +54,18 @@ Monitored hosts require installation of a client, which is also free software, a
 
 
 ## Munin
-... computer system monitoring, network monitoring and infrastructure monitoring software application. Munin offers monitoring and alerting services for servers, switches, applications, and services. It alerts the users when things go wrong and alerts them a second time when the problem has been resolved.
+
+Munin - computer system monitoring, network monitoring and infrastructure monitoring software application. Munin offers monitoring and alerting services for servers, switches, applications, and services. It alerts the users when things go wrong and alerts them a second time when the problem has been resolved.
 
 Munin is written in Perl and uses the RRDtool to create graphs, which are accessible over a web interface. Its emphasis is on plug and play capabilities. About 500 monitoring plugins are currently available. Using Munin you can monitor the performance of your computers, networks, SANs, and applications. It is intended to make it easy to determine "what's different today" when a performance problem crops up and to provide visibility into capacity and utilization of resources.
 
 Munin has a master/node architecture in which the master connects to all the nodes at regular intervals and asks them for data. It then stores the data in RRD files, and (if needed) updates the graphs. One of the main goals has been ease of creating new plugins (graphs).
 
-
  * Links: https://en.wikipedia.org/wiki/Munin_(software), http://munin-monitoring.org/
 
 ## Collectd
 
-... Unix daemon that collects, transfers and stores performance data of computers and network equipment. The acquired data is meant to help system administrators maintain an overview over available resources to detect existing or looming bottlenecks.
+Collectd - Unix daemon that collects, transfers and stores performance data of computers and network equipment. The acquired data is meant to help system administrators maintain an overview over available resources to detect existing or looming bottlenecks.
 
 collectd uses a modular design: The daemon itself only implements infrastructure for filtering and relaying data as well as auxiliary functions and requires very few resources, it even runs on OpenWrt-powered embedded devices. Data acquisition and storage is handled by plug-ins in the form of shared objects.[3] This way code specific to one operating system is mostly kept out of the actual daemon. Plug-ins may have their own dependencies, for example a specific operating system or software libraries. Other tasks performed by the plug-ins include processing of “notifications” and log messages.
 
@@ -76,15 +77,11 @@ Data acquisition plug-ins, called "read plug-ins" in collectd's documentation, c
 So called "write plug-ins" offer the possibility to store the collected data on disk using RRD- or CSV-files, or to send data over the network to a remote instance of the daemon.
 
 
-
-
 Links: https://en.wikipedia.org/wiki/Collectd , http://collectd.org/
-
-
 
 ## Argus 
 
-... is a systems and network monitoring application. It is designed to monitor the status of network services, servers, and other network hardware. It will send alerts when it detects problems.
+Argus is a systems and network monitoring application. It is designed to monitor the status of network services, servers, and other network hardware. It will send alerts when it detects problems.
 
 It is open-source software written entirely in Perl, and provides a web based interface.
 
