@@ -154,3 +154,4 @@ Webcams will always have limited support as USB devices because when using the i
    * Basics of IR Photography: http://www.ir-photo.net/ir_imaging.html
    * Near IR setup: http://wiki.nuigroup.com/Cameras
    * About IR filter in cameras: https://www.raspberrypi.org/blog/whats-that-blue-thing-doing-here/
+   * About IR: http://infragram.org/
