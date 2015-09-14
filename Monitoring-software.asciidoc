@@ -114,3 +114,6 @@ Links: https://en.wikipedia.org/wiki/Argus_(monitoring_software)  http://argus.t
 Alternatively to SNMP, MRTG can be configured to run a script or command, and parse its output for counter values. The MRTG website contains a large library of external scripts to enable monitoring of SQL database statistics, firewall rules, CPU fan RPMs, or virtually any integer-value data.
 
  * https://en.wikipedia.org/wiki/Multi_Router_Traffic_Grapher http://oss.oetiker.ch/mrtg/
+
+## VNC Server for monitoring:
+* [x11vnc](http://www.karlrunge.com/x11vnc/): shows the actual content of a real screen including hardware accelerated material like OpenGL and video 
