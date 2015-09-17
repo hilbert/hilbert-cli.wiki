@@ -13,6 +13,7 @@
 * https://www.graylog.org/centralize-your-docker-container-logging-with-graylog-native-integration/
 * fluentd inside docker image: https://github.com/fluent/fluentd-docker-image
 * fluent plugin for nagios output: https://github.com/miyakawataku/fluent-plugin-nsca
+* shinken(nagios) in docker: http://www.rohit.io/blog/rip-nagios-hello-docker-shinken.html
 
 ## Nagios 
 
