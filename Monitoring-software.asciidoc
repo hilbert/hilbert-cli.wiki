@@ -40,11 +40,11 @@ It provides:
 * An optional web-interface for viewing current network status, notifications, problem history, log files, etc.
 * Data storage via text files rather than database
 
-Links: https://www.nagios.org/, https://en.wikipedia.org/wiki/Nagios, https://exchange.nagios.org/
-
+Links: 
+* https://www.nagios.org/, https://en.wikipedia.org/wiki/Nagios, https://exchange.nagios.org/
+* Nagios != Application Monitoring: http://www.ryanfrantz.com/posts/nagios-application-monitoring/
 * Icinga - forked from Nagios in 2009: https://en.wikipedia.org/wiki/Icinga
 * Shinken – A Nagios compatible replacement: https://en.wikipedia.org/wiki/Shinken_(software)
-
 
 ## Xymon
 
