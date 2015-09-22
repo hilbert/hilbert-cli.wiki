@@ -41,7 +41,9 @@ It provides:
 * Data storage via text files rather than database
 
 Links: 
-* https://www.nagios.org/, https://en.wikipedia.org/wiki/Nagios, https://exchange.nagios.org/
+
+* Nagios: https://www.nagios.org/ & https://en.wikipedia.org/wiki/Nagios
+* Nagios Exchange: https://exchange.nagios.org/
 * Nagios != Application Monitoring: http://www.ryanfrantz.com/posts/nagios-application-monitoring/
 * Icinga - forked from Nagios in 2009: https://en.wikipedia.org/wiki/Icinga
 * Shinken – A Nagios compatible replacement: https://en.wikipedia.org/wiki/Shinken_(software)
