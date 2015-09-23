@@ -1,4 +1,5 @@
-# Free Open Source Network & Host & Apps monitoring solutions with WEB interface
+# Free Open Source Host & Apps (&Network) monitoring solutions with WEB interface
+
 
 ## Overviews:
 * http://www.linuxscrew.com/2012/03/22/linux-monitoring-tools/
@@ -43,9 +44,10 @@ It provides:
 Links: 
 
 * Nagios: https://www.nagios.org/ & https://en.wikipedia.org/wiki/Nagios
-* Nagios Exchange: https://exchange.nagios.org/
+* Nagios Monitoring Agents: https://exchange.nagios.org/directory/Addons/Monitoring-Agents
 * Nagios != Application Monitoring: http://www.ryanfrantz.com/posts/nagios-application-monitoring/
 * Application Monitoring Made Easy ... : https://www.suse.com/communities/conversations/application-monitoring-made-easy-java-applications-using-nagios/
+* Nagios Exchange: https://exchange.nagios.org/
 * Icinga - forked from Nagios in 2009: https://en.wikipedia.org/wiki/Icinga
 * Shinken – A Nagios compatible replacement: https://en.wikipedia.org/wiki/Shinken_(software)
 
