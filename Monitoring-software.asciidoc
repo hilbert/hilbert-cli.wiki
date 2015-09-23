@@ -1,7 +1,15 @@
-# Free Open Source Host & Apps (&Network) monitoring solutions with WEB interface
+# (Free Open Source?) Host & Apps (& Network?) monitoring solutions with WEB interface
 
+## Reqs?:
+
+* Customizable web interface (Dashboard?)
+* Host monitoring
+* Application monitoring
+* Alerting
+* Display Monitoring?
 
 ## Overviews:
+
 * http://www.linuxscrew.com/2012/03/22/linux-monitoring-tools/
 * https://en.wikipedia.org/wiki/Comparison_of_network_monitoring_systems
 * https://en.wikipedia.org/wiki/System_monitor
