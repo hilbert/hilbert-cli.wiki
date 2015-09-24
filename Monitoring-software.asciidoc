@@ -13,6 +13,8 @@
 * http://www.linuxscrew.com/2012/03/22/linux-monitoring-tools/
 * https://en.wikipedia.org/wiki/Comparison_of_network_monitoring_systems
 * https://en.wikipedia.org/wiki/System_monitor
+* https://www.quora.com/Server-Monitoring/What-are-the-best-alternatives-to-Nagios
+* http://serverfault.com/questions/83963/alternatives-to-nagios
 
 ## Docker >= 1.8 logging: Graylog & Fluentd
 * https://docs.docker.com/reference/logging/overview/
