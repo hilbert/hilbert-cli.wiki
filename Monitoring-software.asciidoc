@@ -60,6 +60,8 @@ Links:
 * Nagios Exchange: https://exchange.nagios.org/
 * Icinga - forked from Nagios in 2009: https://en.wikipedia.org/wiki/Icinga
 * Shinken – A Nagios compatible replacement: https://en.wikipedia.org/wiki/Shinken_(software)
+* Opsview - based on nagios: https://en.wikipedia.org/wiki/Opsview
+
 
 ## Xymon
 
