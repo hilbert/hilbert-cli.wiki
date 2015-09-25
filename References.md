@@ -99,3 +99,13 @@ GLX forking:
 * No VB GA/kernel modules in CoreOS: http://stackoverflow.com/a/22642197
 * CoreOS + Nvidia: http://tleyden.github.io/blog/2014/11/04/coreos-with-nvidia-cuda-gpu-drivers/
 * CoreOS + VB GA: https://registry.hub.docker.com/u/yungsang/coreos-vboxguest/ ?
+
+
+### x11vnc & Virtual Xvfb (headless/fake x11 display?):
+
+* http://www.jann.cc/2014/09/06/sandboxing_proprietary_applications_with_docker.html
+* https://en.wikipedia.org/wiki/Xvfb
+* http://askubuntu.com/questions/229989/how-to-setup-x11vnc-to-access-with-graphical-login-screen
+* https://wiki.archlinux.org/index.php/X11vnc
+
+
