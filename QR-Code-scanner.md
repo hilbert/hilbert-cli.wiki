@@ -2,6 +2,7 @@
 
  * http://www.qrcode.com/en/index.html
  * https://en.wikipedia.org/wiki/QR_code
+ * http://www.swisseduc.ch/informatik/theoretische_informatik/qr_codes/docs/qr_standard.pdf
 
 ## Sample QR code with "logo":
  * Original bogus sample url: http://supernova.eso.org/visitor/somefolder/8509384530
