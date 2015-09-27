@@ -15,7 +15,8 @@
 * https://en.wikipedia.org/wiki/System_monitor
 * https://www.quora.com/Server-Monitoring/What-are-the-best-alternatives-to-Nagios
 * http://serverfault.com/questions/83963/alternatives-to-nagios
-* OMD: https://www.digitalocean.com/community/tutorials/how-to-use-open-monitoring-distribution-with-check_mk-on-ubuntu-14-04
+* OMD: http://omdistro.org/start
+* https://www.digitalocean.com/community/tutorials/how-to-use-open-monitoring-distribution-with-check_mk-on-ubuntu-14-04
 
 ## Docker >= 1.8 logging: Graylog & Fluentd
 * https://docs.docker.com/reference/logging/overview/
