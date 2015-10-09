@@ -1,0 +1,1 @@
+Collection of features the base system (aka docker host) needs to have.
