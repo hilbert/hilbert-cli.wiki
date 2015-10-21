@@ -8,6 +8,22 @@
 * Alerting
 * Display Monitoring?
 
+## LowLevel monitoring & management:
+
+* IPMI (for servers)
+* Intel AMT / vPro (Threaded Intel AMT/vPro mass management tool: https://github.com/schnoddelbotz/amtc)
+* http://openwsman.github.io/
+* Windows WMI/WINRM, 
+* Dell DRAC
+* Power supply/plugs/outlets with remote control over ethernet
+
+
+## Remote systems management (and RMM)
+
+* http://www.ansible.com/
+* http://openrsm.sourceforge.net/
+* http://www.monocrat.net/
+
 ## Overviews:
 
 * http://www.linuxscrew.com/2012/03/22/linux-monitoring-tools/
