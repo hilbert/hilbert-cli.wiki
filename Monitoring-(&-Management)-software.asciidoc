@@ -2,11 +2,11 @@
 
 ## Reqs?:
 
-* Customizable web interface (Dashboard?)
-* Host monitoring
-* Application monitoring
-* Alerting
+* Customizable web interface (Dashboard? Status-board)
+* Host & Application & Service monitoring
+* Alerting/Notification
 * Display Monitoring?
+* Custom Heartbeat 
 
 ## LowLevel monitoring & management:
 
@@ -33,6 +33,7 @@
 * http://serverfault.com/questions/83963/alternatives-to-nagios
 * OMD: https://mathias-kettner.de/checkmk_omd.html & http://omdistro.org/start
 * https://www.digitalocean.com/community/tutorials/how-to-use-open-monitoring-distribution-with-check_mk-on-ubuntu-14-04
+* http://blog.unicsolution.com/2014/02/how-to-setup-omd-in-1-hour.html
 * https://github.com/SpringerSBM/basic-docker-omd
 
 ## Docker >= 1.8 logging: Graylog & Fluentd
