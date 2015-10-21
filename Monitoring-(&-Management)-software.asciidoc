@@ -26,15 +26,16 @@
 
 ## Overviews:
 
+* http://blog.unicsolution.com/2013/11/best-monitoring-solution-omd-nagios.html
+* http://blog.unicsolution.com/2014/02/how-to-setup-omd-in-1-hour.html
+* OMD: https://mathias-kettner.de/checkmk_omd.html & http://omdistro.org/start
+* https://www.digitalocean.com/community/tutorials/how-to-use-open-monitoring-distribution-with-check_mk-on-ubuntu-14-04
+* https://github.com/SpringerSBM/basic-docker-omd
 * http://www.linuxscrew.com/2012/03/22/linux-monitoring-tools/
 * https://en.wikipedia.org/wiki/Comparison_of_network_monitoring_systems
 * https://en.wikipedia.org/wiki/System_monitor
 * https://www.quora.com/Server-Monitoring/What-are-the-best-alternatives-to-Nagios
 * http://serverfault.com/questions/83963/alternatives-to-nagios
-* OMD: https://mathias-kettner.de/checkmk_omd.html & http://omdistro.org/start
-* https://www.digitalocean.com/community/tutorials/how-to-use-open-monitoring-distribution-with-check_mk-on-ubuntu-14-04
-* http://blog.unicsolution.com/2014/02/how-to-setup-omd-in-1-hour.html
-* https://github.com/SpringerSBM/basic-docker-omd
 
 ## Docker >= 1.8 logging: Graylog & Fluentd
 * https://docs.docker.com/reference/logging/overview/
