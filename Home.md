@@ -68,3 +68,9 @@ One can open bash shell in the `:main` with `Bash_in_MainGlueApp`
 **TODO**: list of services, settings and dependencies
 
 After starting all the necessary services, customization and configuration one can choose `DEMO` to go on with a presentation.
+
+
+
+## Docker problem with PTMX:
+
+Please either start :ptmx service with a wrokaround or follow https://github.com/malex984/dockapp#x11-would-not-create-a-new-terminal-with-the-following-error-message
