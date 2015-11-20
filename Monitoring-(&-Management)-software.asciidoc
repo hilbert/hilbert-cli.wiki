@@ -103,8 +103,8 @@ Note: don't forget to take care of `ptmx` (e.g. `cd ptmx && make check`)
 
 * Install Check_mk Agent:
 
-Login to  `http://HOST/default/omd/` with `omdadmin` / `omd` with any Web-Browser (note: HOST is the system where OMD is running).
-Download `check-mk-agent_1.2.6p12-1_all.deb` (or newer) from `http://HOST:5000/default/check_mk/agents/`
+Login to  `http://localhost/default/omd/` with `omdadmin` / `omd` with any Web-Browser (note: localhost is the system where OMD is running).
+Download `check-mk-agent_1.2.6p12-1_all.deb` (or newer) from `http://localhost:5000/default/check_mk/agents/`
 
 ```
 sudo dpkg -i check-mk-agent_1.2.6p12-1_all.deb && sudo apt-get install -fy
