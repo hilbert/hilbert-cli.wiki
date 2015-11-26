@@ -113,7 +113,11 @@ sudo apt-get install check-mk-agent-logwatch
 
 Now follow `Start Monitoring Target Hosts` from http://blog.unicsolution.com/2014/02/how-to-setup-omd-in-1-hour.html
 
-ps: original checkmk manual: https://mathias-kettner.de/checkmk_linuxagent.html
+ps: original CheckMK manual: https://mathias-kettner.de/checkmk_linuxagent.html
+
+**NOTE1**: do not forget to go to services and **activate missing** services (if you have any)
+
+**NOTE2**: do not forget to **Activate Changes**! 
 
 * Don't forget get a snapshot via Backup & Restore (WATO / CheckMK):
 
