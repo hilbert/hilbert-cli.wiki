@@ -206,3 +206,4 @@ Alternatively to SNMP, MRTG can be configured to run a script or command, and pa
 * Manageability Ports: https://software.intel.com/sites/manageability/AMT_Implementation_and_Reference_Guide/default.htm?turl=WordDocuments%2Fmanageabilityports.htm
 * setup and usage: http://www.panticz.de/Intel-AMT-vPro-under-Linux
 * https://github.com/dustinkirkland/orange-box
+* http://linux.die.net/man/7/amt-howto (seems to be deprecated)
