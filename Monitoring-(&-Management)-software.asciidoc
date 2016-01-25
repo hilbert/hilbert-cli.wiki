@@ -201,3 +201,8 @@ Alternatively to SNMP, MRTG can be configured to run a script or command, and pa
 
 ## VNC Server for monitoring:
 * [x11vnc](http://www.karlrunge.com/x11vnc/): shows the actual content of a real screen including hardware accelerated material like OpenGL and video 
+
+## Intel vPro / AMT
+* Manageability Ports: https://software.intel.com/sites/manageability/AMT_Implementation_and_Reference_Guide/default.htm?turl=WordDocuments%2Fmanageabilityports.htm
+* setup and usage: http://www.panticz.de/Intel-AMT-vPro-under-Linux
+* https://github.com/dustinkirkland/orange-box
