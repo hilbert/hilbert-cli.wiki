@@ -17,7 +17,8 @@
 * Possible Interfaces: RS-232 serial / USB HID Keyboard / USB COM
 * Visible Lighting (Red / Green), Beeper
 * Knows all common 1D and 2D codes
-* Configuration Programming Mode via scanning lables in addition to configuration software :(
+* Label Programming Mode in addition to PC config. software
+(TODO: Disable Data Matrix & Mirror Reading Mode & Decode Negative Image)
 
 * Datalogic Gryphon (GFS4400): http://www.datalogic.com/eng/products/automatic-data-capture/oem-products/gryphon-i-gfe4400-2d-pd-194.html
 * Motorola DS457-SR (Zebra DS457-HD): http://pgrasc.org/wp-content/uploads/2013/06/DS457.pdf / https://www.zebra.com/us/en/products/scanners/fixed-mount-scanners/ds457.html
