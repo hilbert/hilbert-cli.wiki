@@ -11,16 +11,21 @@
 
  * other ideas for design QR codes: http://vecg.cs.ucl.ac.uk/Projects/SmartGeometry/halftone_QR/halftoneQR_sigga13.html (halftone QR codes)
 
-# Integrated units 
-* Fixed mount
-* Internal Sensors / Auto-Trigger
-* Possible Interfaces: RS-232 serial / USB HID Keyboard / USB COM
-* Visible Lighting (Red / Green), Beeper
-* Knows all common 1D and 2D codes
-* Label Programming Mode in addition to PC config. software
-(TODO: Disable Data Matrix & Mirror Reading Mode & Decode Negative Image)
+# Integrated Scanner Units 
 
-* Datalogic Gryphon (GFS4400): http://www.datalogic.com/eng/products/automatic-data-capture/oem-products/gryphon-i-gfe4400-2d-pd-194.html
+## Requirements:
+
+* Reads QR-Code
+* Fixed mount
+* Internal Sensors, External- & Auto-Trigger
+* Interface: RS-232 serial / USB HID Keyboard / USB COM
+* lockable Label-Programming Mode!
+* Lighting: visible red & green
+* Beeper?
+
+## Species:
+* HONEYWELL Vuquest 3310g: https://www.honeywellaidc.com/en-US/Pages/Product.aspx?category=hands-free-barcode-scanner&cat=HSM&pid=Vuquest3310g
+* Datalogic Gryphon (GFS4400+): http://www.datalogic.com/eng/products/automatic-data-capture/oem-products/gryphon-i-gfe4400-2d-pd-194.html
 * Motorola DS457-SR (Zebra DS457-HD): http://pgrasc.org/wp-content/uploads/2013/06/DS457.pdf / https://www.zebra.com/us/en/products/scanners/fixed-mount-scanners/ds457.html
 * Cognex DataMan: industrial & way too expensive!
 
