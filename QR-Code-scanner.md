@@ -17,13 +17,11 @@
 * Possible Interfaces: RS-232 serial / USB HID Keyboard / USB COM
 * Visible Lighting (Red / Green), Beeper
 * Knows all common 1D and 2D codes
+* Configuration Programming Mode via scanning lables in addition to configuration software :(
 
-
-* Datalogic Gryphon (GFS4400)
-   * GFE4490: http://www.barcodeeuropa.de/datalogic-gryphon-gfe4490-einbauscanner-2d-rs-232-usb::26627.html
-   * GFS4470: http://www.ebay.de/itm/GFS4470-Datalogic-Gryphon-GFS44002D-Fixed-Mount-Area-Imager-Bar-Code-Reader-2D-/141868435388?hash=item21080487bc:g:es8AAOSwv0tVfEQP
-* Motorola DS457-SR
-
+* Datalogic Gryphon (GFS4400): http://www.datalogic.com/eng/products/automatic-data-capture/oem-products/gryphon-i-gfe4400-2d-pd-194.html
+* Motorola DS457-SR (Zebra DS457-HD): http://pgrasc.org/wp-content/uploads/2013/06/DS457.pdf / https://www.zebra.com/us/en/products/scanners/fixed-mount-scanners/ds457.html
+* Cognex DataMan: industrial & way too expensive!
 
 # Software:
 
