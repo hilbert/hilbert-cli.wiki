@@ -11,6 +11,20 @@
 
  * other ideas for design QR codes: http://vecg.cs.ucl.ac.uk/Projects/SmartGeometry/halftone_QR/halftoneQR_sigga13.html (halftone QR codes)
 
+# Integrated units 
+* Fixed mount
+* Internal Sensors / Auto-Trigger
+* Possible Interfaces: RS-232 serial / USB HID Keyboard / USB COM
+* Visible Lighting (Red / Green), Beeper
+* Knows all common 1D and 2D codes
+
+
+* Datalogic Gryphon (GFS4400)
+   * GFE4490: http://www.barcodeeuropa.de/datalogic-gryphon-gfe4490-einbauscanner-2d-rs-232-usb::26627.html
+   * GFS4470: http://www.ebay.de/itm/GFS4470-Datalogic-Gryphon-GFS44002D-Fixed-Mount-Area-Imager-Bar-Code-Reader-2D-/141868435388?hash=item21080487bc:g:es8AAOSwv0tVfEQP
+* Motorola DS457-SR
+
+
 # Software:
 
 ## Linux WebCam setup (V4L)
