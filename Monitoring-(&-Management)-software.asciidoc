@@ -37,6 +37,13 @@
 * https://www.quora.com/Server-Monitoring/What-are-the-best-alternatives-to-Nagios
 * http://serverfault.com/questions/83963/alternatives-to-nagios
 
+## Overviews (concerning OMD and Check_MK): 
+
+* Hands-on tutorial on OMD: https://github.com/iamc/OMD-hands-on/blob/master/OMD-hands-on.rst
+* About Check_MK: https://en.wikipedia.org/wiki/Check_MK
+* Original CheckMK manual: https://mathias-kettner.de/checkmk_linuxagent.html
+
+
 ## Docker >= 1.8 logging: Graylog & Fluentd
 * https://docs.docker.com/reference/logging/overview/
 * http://blog.treasuredata.com/blog/2015/08/03/5-use-cases-docker-fluentd/
@@ -84,12 +91,6 @@ Links:
 * Opsview - based on nagios: https://en.wikipedia.org/wiki/Opsview
 * NRPE setup: http://docs.icinga.org/latest/en/nrpe.html
 
-Links concerning OMD and Check_MK: 
-
-* Now follow `Start Monitoring Target Hosts` from http://blog.unicsolution.com/2014/02/how-to-setup-omd-in-1-hour.html
-* Hands-on tutorial on OMD: https://github.com/iamc/OMD-hands-on/blob/master/OMD-hands-on.rst
-* About Check_MK: https://en.wikipedia.org/wiki/Check_MK
-* Original CheckMK manual: https://mathias-kettner.de/checkmk_linuxagent.html
 
 ### Howto use out images with OMD and Check_MD:
 
@@ -118,6 +119,8 @@ sudo dpkg -i check-mk-agent_1.2.6p12-1_all.deb && sudo apt-get install -fy
 sudo apt-get install check-mk-agent-logwatch
 ```
 
+Now follow `Start Monitoring Target Hosts` from http://blog.unicsolution.com/2014/02/how-to-setup-omd-in-1-hour.html
+
 **NOTE1**: do not forget to go to services and **activate missing** services (if you have any)
 
 **NOTE2**: do not forget to **Activate Changes**! 
@@ -125,10 +128,6 @@ sudo apt-get install check-mk-agent-logwatch
 * Don't forget get a snapshot via Backup & Restore (WATO / CheckMK):
 
 http://localhost/default/check_mk/index.py?start_url=%2Fdefault%2Fcheck_mk%2Fwato.py%3Fmode%3Dsnapshot
-
-
-Note that you may need to switch on "Allow upload of insecure WATO snapshots" on "Global configuration settings for Check_MK" (http://localhost/default/check_mk/index.py?start_url=%2Fdefault%2Fcheck_mk%2Fwato.py%3Fmode%3Dglobalvars)
-
 
 ## Xymon
 
