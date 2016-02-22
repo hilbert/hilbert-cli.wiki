@@ -87,7 +87,7 @@ Links:
 Links concerning OMD and Check_MK: 
 
 * Now follow `Start Monitoring Target Hosts` from http://blog.unicsolution.com/2014/02/how-to-setup-omd-in-1-hour.html
-* Hands-on tutorial on OMD: https://github.com/iamc/OMD-hands-on
+* Hands-on tutorial on OMD: https://github.com/iamc/OMD-hands-on/blob/master/OMD-hands-on.rst
 * About Check_MK: https://en.wikipedia.org/wiki/Check_MK
 * Original CheckMK manual: https://mathias-kettner.de/checkmk_linuxagent.html
 
