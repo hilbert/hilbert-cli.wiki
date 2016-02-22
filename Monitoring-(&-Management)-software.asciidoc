@@ -84,7 +84,14 @@ Links:
 * Opsview - based on nagios: https://en.wikipedia.org/wiki/Opsview
 * NRPE setup: http://docs.icinga.org/latest/en/nrpe.html
 
-### Howto:
+Links concerning OMD and Check_MK: 
+
+* Now follow `Start Monitoring Target Hosts` from http://blog.unicsolution.com/2014/02/how-to-setup-omd-in-1-hour.html
+* Hands-on tutorial on OMD: https://github.com/iamc/OMD-hands-on
+* About Check_MK: https://en.wikipedia.org/wiki/Check_MK
+* Original CheckMK manual: https://mathias-kettner.de/checkmk_linuxagent.html
+
+### Howto use out images with OMD and Check_MD:
 
 * Get and run OMD:
 
@@ -110,10 +117,6 @@ Download `check-mk-agent_1.2.6p12-1_all.deb` (or newer) from `http://localhost:5
 sudo dpkg -i check-mk-agent_1.2.6p12-1_all.deb && sudo apt-get install -fy
 sudo apt-get install check-mk-agent-logwatch
 ```
-
-Now follow `Start Monitoring Target Hosts` from http://blog.unicsolution.com/2014/02/how-to-setup-omd-in-1-hour.html
-
-ps: original CheckMK manual: https://mathias-kettner.de/checkmk_linuxagent.html
 
 **NOTE1**: do not forget to go to services and **activate missing** services (if you have any)
 
