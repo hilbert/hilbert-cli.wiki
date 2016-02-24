@@ -209,3 +209,8 @@ Alternatively to SNMP, MRTG can be configured to run a script or command, and pa
 * setup and usage: http://www.panticz.de/Intel-AMT-vPro-under-Linux
 * https://github.com/dustinkirkland/orange-box
 * http://linux.die.net/man/7/amt-howto (seems to be deprecated)
+
+## Power management options
+* Wake on LAN (BIOS)
+* Wake on RTC (BIOS)
+* http://linux.die.net/man/8/rtcwake[rtcwake] (software to adjust Wake on RTC settings and then put system to sleep or power off)
