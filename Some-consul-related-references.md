@@ -14,11 +14,11 @@
 ## Docker image: 
 * https://hub.docker.com/r/progrium/consul/
 
+
 ## Swarm:
 * https://developer.atlassian.com/blog/2016/01/docker-cluster-reverse-proxy-1/
 * http://blog.scottlowe.org/2015/03/06/running-own-docker-swarm-cluster/
 * http://blog.arungupta.me/docker-swarm-cluster-using-consul/
-
 
 ## Service discovery / Registrator:
 * http://stackoverflow.com/questions/32745275/docker-registrator-and-consul-by-example
@@ -27,3 +27,7 @@
 * https://jlordiales.me/2015/02/03/registrator/
 * http://progrium.com/blog/2014/09/10/automatic-docker-service-announcement-with-registrator/
 * https://lostechies.com/gabrielschenker/2016/01/27/service-discovery/
+
+## HTTP JSON API
+* https://docs.docker.com/engine/reference/api/remote_api_client_libraries/
+* https://www.consul.io/docs/agent/http.html
