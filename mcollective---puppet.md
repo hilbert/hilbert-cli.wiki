@@ -11,3 +11,5 @@
 
 ## Swarm:
 * https://puppet.com/blog/deploying-docker-swarm-puppet
+* https://github.com/scotty-c/puppet-demo
+
