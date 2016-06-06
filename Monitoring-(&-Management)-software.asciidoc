@@ -209,6 +209,12 @@ Alternatively to SNMP, MRTG can be configured to run a script or command, and pa
 * setup and usage: http://www.panticz.de/Intel-AMT-vPro-under-Linux
 * https://github.com/dustinkirkland/orange-box
 * http://linux.die.net/man/7/amt-howto (seems to be deprecated)
+* vPRO Activation: https://communities.intel.com/message/123710#123710
+* MEBx: 
+   * http://www.intel.com/content/www/us/en/support/boards-and-kits/desktop-boards/000005897.html
+   * http://www.intel.com/content/dam/support/us/en/documents/motherboards/desktop/sb/intelmebxsettings_v02.pdf
+
+
 
 ## Power management options
 * Wake on LAN (BIOS)
