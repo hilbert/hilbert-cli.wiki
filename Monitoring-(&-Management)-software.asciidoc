@@ -209,6 +209,7 @@ Alternatively to SNMP, MRTG can be configured to run a script or command, and pa
 * setup and usage: http://www.panticz.de/Intel-AMT-vPro-under-Linux
 * https://github.com/dustinkirkland/orange-box
 * http://linux.die.net/man/7/amt-howto (seems to be deprecated)
+* NUC: http://www.virten.net/2013/11/howto-intel-nuc-remote-kvm-with-amt-powered-by-vpro/
 * vPRO Activation: https://communities.intel.com/message/123710#123710
 * MEBx: 
    * http://www.intel.com/content/www/us/en/support/boards-and-kits/desktop-boards/000005897.html
