@@ -4,129 +4,13 @@
 * Server side 
 * Station side (for server-less mode)
 
-## General points:
-* 
+## Management (server-side) back-end scripts:
 
-* Helper for now: `forall.sh SERVER_SIDE_SCRIPT_BASENAME ADDITIONAL_ARGUMENTS_FOR_SCRIPT`
-* NOTE: `forall.sh` may be replaced with argument to server-side scripts instead of leading station-id argument.
+NOTE: ALL low-level scripts take non-empty `STATION_ID` as the 1st argument and require proper station configurations folder `./STATIONS/STATION_ID/`
 
-* Arguments coming AFTER the leading STATION_ID argument to server-side scripts will be forwarded AS IS to the corresponding command run on the station. 
+NOTE: Arguments coming AFTER the leading `STATION_ID` argument to server-side scripts will be forwarded AS IS to the corresponding command run on the station. 
 
-
-
-Exit codes may be as follows (see status.sh, others will be updated):
-0: success
-1: detected error which is not our fault (e.g. network / HW etc): user
-can try again
-2: error due to wrong usage of scripts / in config files or some
-assumption was violated.
-other positive values: something unexpected has happened.
-
-One also needs to capture both stdout and STDERR.
-
-Error messages (in STDERR) that are meant to be presented to users (admins) must be as informative as possible.
-
-# Adding new station / Initial generation:
-
-## Details on station configuration file `STATIONS/` StationID `/station.cfg` (under development)
-
-see the current template in `dockapp/mng/templates/station.cfg`
-
-* generate corresponding config folder (with profile 'simple'):
-`init.sh new-station-id simple`
-
-* `refresh.sh StationID`?
-
-* transfer all the configs to corresponding station: `deploy.sh StationID` + 
-port-deployment action: `prepare.sh StationID`
-
-* start with default services and TOP GUI app.: `default.sh StationID`
-
-* One can now add 'StationID' (by its fixed host-name or IP if static) to OMD
-(**local** URL: supernova.mfo.de/default) according to
-http://blog.unicsolution.com/2014/02/how-to-setup-omd-in-1-hour.html
-(section: Start Monitoring Target Hosts)
-
-
-# Server side scripts:
-
-
-Therefore shutting station down is done with:
-* `shutdown.sh StationId -h now` (to power-off it)
-* `shutdown.sh StationId -r now` (to reboot it)
-
-Note that ATM:
-* Stopping STATION means: 
-1. `finishall.sh STATION` (stop / remove running docker containers) 
-2. `shutdown.sh STATION -h now` (power-off station)
-
-* Starting STATION means (in worst case):
-1. start.sh STATION   (wake-up or start the station)
-2.1 deploy.sh STATION (transfer configs and scripts to the station if update is necessary)
-2.2 prepare.sh STATION  (do port-deployment on the station)
-3. default_update.sh STATION (start all our services and GUI application + get lastapp.cfg)
-
-* Switch GUI on STATION:
-1. topswitch_update.sh STATION app (switch  GUI app + get lastapp.cfg)
-
-Moreover before UI starts:
-1. sync.sh (sync STATIONS/ - configs & station scripts with CMS) 
-
-
-
-
-# Old Overview:
-
-first of all here is a short general OVERVIEW of the current backend
-prototype scripts and involved configuration files.
-
-# Initialization (will create/refresh ./STATIONS/STATION_ID/* out of
-./templates/*):
-
-./init.sh STATION_ID [STATION_TYPE [ACCESS_METHOD]]
-./refresh.sh STATION_ID
-
-# Current configuration files and scripts (originally in ./templates/
-and after transformation in each subfolder of ./STATIONS/, to be
-deployed into '~/.config/dockapp/' on each station):
-
-* station.cfg  # Main variables about the station. Should be set and
-fixed forever.
-
-NOTE: the rest of configs and scripts should be removed from here once
-the development is finished.
-
-* startup.cfg # determine BG & default FG out of station_type  (from
-station.cfg)
-* access.cfg # determine system access parameters for the station
-* compose.cfg docker.cfg docker-compose.yml # determine station local
-SW configuration (docker, X11, pulseaudio etc) for proper
-docker-compose functioning
-* luncher.sh finishall.sh default.sh prepare.sh topswitch.sh # actual
-action handlers for the corresponding management backend scripts
-described below.
-* ptmx.sh # workaround for docker glitch. To be run by prepare.sh
-
-# Frontend protoype:
-
-./www.sh # serves files and subfolders from current directory via
-http://localhost:8080/
-./bashttpd # frontend prototype handler with handlers described in
-./bashttpd.conf
-./mng.sh # start ./bashttpd to handle requests at
-http://localhost:9000/ and www.sh to serve the content of ./STATIONS
-
-# Management backend scripts:
-
-NOTE: they ALL take non-empty STATION_ID as the 1st argument and
-require proper configurations at ./STATIONS/STATION_ID/*
-
-# Basic scripts:
-
-./forall.sh SHELL_SCRIPT # for all S in ./STATIONS/list runs
-./SHELL_SCRIPT.sh $S
-./start.sh STATION_ID [WAKE_UP_ARGS] # tries to wake-up the station
-specified by STATION_ID
+* `./start.sh STATION_ID [WAKE_UP_ARGS]` (tries to wake-up the station specified by `STATION_ID`)
 
 ./remote.sh STATION_ID CMD_WITH_ARGS # runs the command specified by
 'CMD_WITH_ARGS' on the specified remote station via ssh. This is the
@@ -157,17 +41,115 @@ start to APP2 + update remote lastapp.cfg
 * ./finishall.sh STATION_ID # stop/kill all BG and FG apps on the
 specified station
 
-## remote_sbin.sh - helper for the following scripts that will
+* remote_sbin.sh - helper for the following scripts that will
 remotely run corresponding system command (based on ./remote.sh):
 
-reboot.sh STATION_ID [ARGS]    # run [sudo -n -P /usr/sbin/reboot
+* reboot.sh STATION_ID [ARGS]    # run [sudo -n -P /usr/sbin/reboot
 ARGS]    on the specified station
-poweroff.sh STATION_ID [ARGS] # run [sudo -n -P /usr/sbin/poweroff
+* poweroff.sh STATION_ID [ARGS] # run [sudo -n -P /usr/sbin/poweroff
 ARGS] on the specified station
-shutdown.sh STATION_ID [ARGS] # run [sudo -n -P /usr/sbin/shutdown
+* shutdown.sh STATION_ID [ARGS] # run [sudo -n -P /usr/sbin/shutdown
 ARGS] on the specified station
 
 NOTE that these system commands require password-less permissions on
 the target system.
 
+* Helpers: 
+  * `./forall.sh SERVER_SIDE_SCRIPT_BASENAME ADDITIONAL_ARGUMENTS_FOR_SCRIPT`: for all valid STATION_ID in ./STATIONS/list runs: `./SERVER_SIDE_SCRIPT_BASENAME.sh $STATION_ID ADDITIONAL_ARGUMENTS_FOR_SCRIPT`
+  * NOTE: `forall.sh` may be replaced with argument to server-side scripts instead of leading station-id argument.
 
+
+* Exit codes may be as follows (see status.sh, others will be updated):
+0: success
+1: detected error which is not our fault (e.g. network / HW etc): user
+can try again
+2: error due to wrong usage of scripts / in config files or some
+assumption was violated.
+other positive values: something unexpected has happened.
+
+One also needs to capture both stdout and STDERR.
+
+Error messages (in STDERR) that are meant to be presented to users (admins) must be as informative as possible.
+
+# Adding new station / Initial generation:
+
+## Details on station configuration file `STATIONS/` StationID `/station.cfg` (under development)
+
+see the current template in `dockapp/mng/templates/station.cfg`
+
+* Generate initial configuration folder: `init.sh station [STATION_TYPE [ACCESS_METHOD]]`
+  1. e.g. `init.sh new-station-id simple $DM` (station type/profile: `simple`)
+  1. `DM=docker-machine init.sh new-station-id simple docker-machine` (same but for accessing it via `docker-machine`)
+  * Refresh station configuration in case of template/station-side-scripts changes: `refresh.sh StationID`?
+
+* transfer all the configs to corresponding station: `deploy.sh StationID` + 
+port-deployment action: `prepare.sh StationID`
+
+* start with default services and TOP GUI app.: `default.sh StationID`
+
+* One can now add 'StationID' (by its fixed host-name or IP if static) to OMD (**local** URL: supernova.mfo.de/default) according to http://blog.unicsolution.com/2014/02/how-to-setup-omd-in-1-hour.html (section: Start Monitoring Target Hosts)
+
+
+# Server side scripts:
+
+
+## Front-end:
+
+* To be done before front-end starts:
+  1. `sync.sh` (to synchronize local cache `STATIONS/` with station configs & scripts from CMS) 
+
+* Starting STATION means (in worst case):
+  1. start.sh STATION   (wake-up or start the station)
+  2. deploy.sh STATION (transfer configs and scripts to the station if update is necessary)
+    1. prepare.sh STATION  (do port-deployment on the station)
+  3. default_update.sh STATION (start all our services and GUI application + get lastapp.cfg)
+
+* Switch GUI on STATION:
+  1. topswitch_update.sh STATION app (switch  GUI app + get lastapp.cfg)
+
+* Stopping STATION means: 
+  1. `finishall.sh STATION` (stop / remove running docker containers) 
+  2. shutting station down can be done with:
+    * `shutdown.sh StationId -h now` (to power-off it) or
+    * `shutdown.sh StationId -r now` (to reboot it)
+
+
+
+# short general OVERVIEW of the current back-end management scripts and involved configuration files.
+
+## Initialization (will create/refresh ./STATIONS/STATION_ID/* out of
+./templates/*):
+
+`./init.sh STATION_ID [STATION_TYPE [ACCESS_METHOD]]`
+
+`./refresh.sh STATION_ID`
+
+## Current configuration files and scripts (originally in ./templates/
+and after transformation in each subfolder of ./STATIONS/, to be
+deployed into '~/.config/dockapp/' on each station):
+
+* station.cfg  # Main variables about the station. Should be set and
+fixed forever.
+
+NOTE: the rest of configs and scripts should be removed from here once
+the development is finished.
+
+* startup.cfg # determine BG & default FG out of station_type  (from
+station.cfg)
+* access.cfg # determine system access parameters for the station
+* compose.cfg docker.cfg docker-compose.yml # determine station local
+SW configuration (docker, X11, pulseaudio etc) for proper
+docker-compose functioning
+* luncher.sh finishall.sh default.sh prepare.sh topswitch.sh # actual
+action handlers for the corresponding management backend scripts
+described below.
+* ptmx.sh # workaround for docker glitch. To be run by prepare.sh
+
+## Old low-level front-end / proxy:
+
+./www.sh # serves files and subfolders from current directory via
+http://localhost:8080/
+./bashttpd # frontend prototype handler with handlers described in
+./bashttpd.conf
+./mng.sh # start ./bashttpd to handle requests at
+http://localhost:9000/ and www.sh to serve the content of ./STATIONS
