@@ -6,70 +6,43 @@
 
 ## Management (server-side) back-end scripts:
 
-NOTE: ALL low-level scripts take non-empty `STATION_ID` as the 1st argument and require proper station configurations folder `./STATIONS/STATION_ID/`
+* ALL low-level scripts take non-empty `STATION_ID` as the 1st argument and require proper station configurations folder `./STATIONS/STATION_ID/`
+* Arguments coming AFTER the leading `STATION_ID` argument to server-side scripts will be forwarded AS IS to the corresponding command run on the station. 
+* Exit codes may be as follows (see status.sh, others will be updated):
+  * 0: success
+  * 1: detected error which is not our fault (e.g. network / HW etc): user can try again
+  * 2: error due to wrong usage of scripts / in config files or some assumption was violated. 
+  * other positive values: something unexpected has happened.
 
-NOTE: Arguments coming AFTER the leading `STATION_ID` argument to server-side scripts will be forwarded AS IS to the corresponding command run on the station. 
+* One also needs to capture both stdout and STDERR. 
+* NOTE: Error messages (in STDERR) that are meant to be presented to users (admins) must be as informative as possible.
 
-* `./start.sh STATION_ID [WAKE_UP_ARGS]` (tries to wake-up the station specified by `STATION_ID`)
 
-./remote.sh STATION_ID CMD_WITH_ARGS # runs the command specified by
-'CMD_WITH_ARGS' on the specified remote station via ssh. This is the
-working-horse for the rest of management scripts.
-
-./docker.sh STATION_ID ARGS # run "docker ARGS"  on the specified
-station via [./remote.sh STATION_ID docker ARGS]
-
-./deploy.sh STATION_ID # deploys the content of
-"http://localhost:8080/STATION_ID" to the specified station via
-[./remote.sh STATION_ID '...']
-
-## remote_cmd.sh - helper for the following scripts that will remotely
-run the deployed (with the same name) script (see ./template/*.sh).
-Based on ./remote.sh.
-
-* ./prepare.sh STATION_ID # prepare the system for the framework
-execution (to be run once after system boot-up)
-
-* ./luncher.sh STATION_ID COMPOSE_CMD_WITH_ARGS # run 'docker-compose
-COMPOSE_CMD_WITH_ARGS'  in remote cache directory (~/.config/dockapp/)
-with all the deployed configuration files after reading all deployed
-configs. This is the basis for the following high-level wrappers:
-
-* ./default.sh STATION_ID # lunch all BG and FG apps on the specified station
-* ./topswitch.sh STATION_ID APP2 # stop/kill the current FG app and
-start to APP2 + update remote lastapp.cfg
-* ./finishall.sh STATION_ID # stop/kill all BG and FG apps on the
+### Server-side:
+* `start.sh STATION_ID [WAKE_UP_ARGS]` (tries to wake-up the station specified by `STATION_ID`)
+* `docker.sh STATION_ID ARGS` (run "docker ARGS"  on the specified station via `./remote.sh STATION_ID docker ARGS`)
+* `deploy.sh STATION_ID` (deploys the content of "./STATIONS/STATION_ID/" to the specified station via `scp` 
+NOTE: deployment method may change in the future
+* `prepare.sh STATION_ID` (prepare the system for the framework execution. To be run once after system boot-up)
+* `luncher.sh STATION_ID COMPOSE_CMD_WITH_ARGS` (run `docker-compose COMPOSE_CMD_WITH_ARGS` on the remote station within corresponding configuration directory (e.g. `~/.config/dockapp/`) with all the deployed configuration files after reading all deployed configs. This is the basis for the following high-level wrappers:
+  * `default.sh STATION_ID` # lunch all BG and FG apps on the specified station
+  * `topswitch.sh STATION_ID APP2` # stop/kill the current FG app and start to APP2 + update remote lastapp.cfg
+  * `finishall.sh STATION_ID # stop/kill all BG and FG apps on the
 specified station
 
-* remote_sbin.sh - helper for the following scripts that will
-remotely run corresponding system command (based on ./remote.sh):
-
-* reboot.sh STATION_ID [ARGS]    # run [sudo -n -P /usr/sbin/reboot
-ARGS]    on the specified station
-* poweroff.sh STATION_ID [ARGS] # run [sudo -n -P /usr/sbin/poweroff
-ARGS] on the specified station
-* shutdown.sh STATION_ID [ARGS] # run [sudo -n -P /usr/sbin/shutdown
-ARGS] on the specified station
-
-NOTE that these system commands require password-less permissions on
-the target system.
-
-* Helpers: 
-  * `./forall.sh SERVER_SIDE_SCRIPT_BASENAME ADDITIONAL_ARGUMENTS_FOR_SCRIPT`: for all valid STATION_ID in ./STATIONS/list runs: `./SERVER_SIDE_SCRIPT_BASENAME.sh $STATION_ID ADDITIONAL_ARGUMENTS_FOR_SCRIPT`
+### Helpers: 
+* `./forall.sh SERVER_SIDE_SCRIPT_BASENAME ADDITIONAL_ARGUMENTS_FOR_SCRIPT`: for all valid STATION_ID in ./STATIONS/list runs: `./SERVER_SIDE_SCRIPT_BASENAME.sh $STATION_ID ADDITIONAL_ARGUMENTS_FOR_SCRIPT`
   * NOTE: `forall.sh` may be replaced with argument to server-side scripts instead of leading station-id argument.
+* `remote.sh STATION_ID CMD ARGS` (runs the command specified by `CMD ARGS` on the specified remote station via ssh. This is the main working-horse for the rest of management scripts.
+NOTE: uses `SSH_OPTS` from Station configuration folder (see `station.cfg` and `access.cfg`) to do password-less command execution via `ssh`. 
+  * NOTE: it is assumed that the station's user has (sudo password-less) permissions to run the commands.
+* `remote_cmd.sh` - helper for the following scripts that will remotely run the deployed (with the same name) script (see `./template/*.sh`). Runs `./remote.sh ...`
+* `remote_sbin.sh` - helper for the following scripts that will remotely run corresponding system command (based on `remote.sh`):
+  * `reboot.sh STATION_ID [ARGS]` (run `sudo -n -P /usr/sbin/reboot ARGS` on the specified station)
+  * `poweroff.sh STATION_ID [ARGS]` (run `sudo -n -P /usr/sbin/poweroff ARGS` on the specified station)
+  * `shutdown.sh STATION_ID [ARGS]` (run `sudo -n -P /usr/sbin/shutdown ARGS` on the specified station)
+  NOTE that these system commands require password-less permissions on the target system.
 
-
-* Exit codes may be as follows (see status.sh, others will be updated):
-0: success
-1: detected error which is not our fault (e.g. network / HW etc): user
-can try again
-2: error due to wrong usage of scripts / in config files or some
-assumption was violated.
-other positive values: something unexpected has happened.
-
-One also needs to capture both stdout and STDERR.
-
-Error messages (in STDERR) that are meant to be presented to users (admins) must be as informative as possible.
 
 # Adding new station / Initial generation:
 
@@ -101,7 +74,7 @@ port-deployment action: `prepare.sh StationID`
 * Starting STATION means (in worst case):
   1. start.sh STATION   (wake-up or start the station)
   2. deploy.sh STATION (transfer configs and scripts to the station if update is necessary)
-    1. prepare.sh STATION  (do port-deployment on the station)
+    * prepare.sh STATION  (do port-deployment action on the station)
   3. default_update.sh STATION (start all our services and GUI application + get lastapp.cfg)
 
 * Switch GUI on STATION:
